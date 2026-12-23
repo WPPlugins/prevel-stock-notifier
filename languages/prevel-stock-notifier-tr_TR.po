@@ -1,0 +1,1034 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Prevel Stock Notifier for WooCommerce 2.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-stock-notifier\n"
+"POT-Creation-Date: 2026-12-19T06:54:28+00:00\n"
+"PO-Revision-Date: 2026-12-13 00:00+0300\n"
+"Last-Translator: Prevel\n"
+"Language-Team: Prevel\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: prevel-stock-notifier\n"
+
+#. Plugin Name of the plugin
+#: prevel-stock-notifier.php:5
+msgid "Prevel Stock Notifier for WooCommerce"
+msgstr "Prevel Stock Notifier for WooCommerce"
+
+#. Plugin URI of the plugin
+#: prevel-stock-notifier.php:7
+msgid "https://getprevel.com/plugins/prevel-stock-notifier/"
+msgstr "https://getprevel.com/plugins/prevel-stock-notifier/"
+
+#. Description of the plugin
+#: prevel-stock-notifier.php:9
+msgid "Back-in-stock email alerts for out-of-stock products and variations. Stock-aware waves, double opt-in and queued sending that never slows the store down."
+msgstr "Stokta olmayan ürün ve varyasyonlar için e-posta ile stoğa geldi bildirimi. Stoğa göre dalgalar, çift onay ve kuyruklu gönderim; mağazayı hiç yavaşlatmaz."
+
+#. Author of the plugin
+#: prevel-stock-notifier.php:23
+msgid "Prevel"
+msgstr "Prevel"
+
+#. Author URI of the plugin
+#: prevel-stock-notifier.php:25
+msgid "https://getprevel.com/"
+msgstr "https://getprevel.com/"
+
+#: includes/admin/class-prevelstock-admin.php:40 includes/admin/class-prevelstock-admin.php:41 includes/admin/class-prevelstock-admin.php:192 includes/admin/class-prevelstock-admin.php:946
+msgid "Stock Notifier"
+msgstr "Stock Notifier"
+
+#. translators: %s: contrast ratio, for example 2.9
+#: includes/admin/class-prevelstock-admin.php:71
+msgid "These two colours are hard to read together (contrast %s:1; at least 4.5:1 is recommended)."
+msgstr "Bu iki renk birlikte zor okunuyor (kontrast %s:1; en az 4.5:1 önerilir)."
+
+#: includes/admin/class-prevelstock-admin.php:86 includes/admin/class-prevelstock-admin.php:128
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/admin/class-prevelstock-admin.php:126
+msgid "Requests"
+msgstr "Talepler"
+
+#: includes/admin/class-prevelstock-admin.php:127
+msgid "Report"
+msgstr "Rapor"
+
+#: includes/admin/class-prevelstock-admin.php:139
+msgid "Log"
+msgstr "Günlük"
+
+#: includes/admin/class-prevelstock-admin.php:152 includes/class-prevelstock-privacy.php:155
+msgid "Unconfirmed"
+msgstr "Onaylanmadı"
+
+#: includes/admin/class-prevelstock-admin.php:153 includes/admin/class-prevelstock-admin.php:303 includes/admin/class-prevelstock-report-table.php:44 includes/class-prevelstock-account.php:151 includes/class-prevelstock-privacy.php:156
+msgid "Waiting"
+msgstr "Bekleniyor"
+
+#: includes/admin/class-prevelstock-admin.php:154 includes/class-prevelstock-privacy.php:157
+msgid "Queued"
+msgstr "Kuyrukta"
+
+#: includes/admin/class-prevelstock-admin.php:155 includes/admin/class-prevelstock-admin.php:304 includes/admin/class-prevelstock-report-table.php:45 includes/class-prevelstock-account.php:153 includes/class-prevelstock-privacy.php:158
+msgid "Notified"
+msgstr "Haber verildi"
+
+#: includes/admin/class-prevelstock-admin.php:156 includes/admin/class-prevelstock-admin.php:305 includes/admin/class-prevelstock-report-table.php:46 includes/class-prevelstock-privacy.php:159
+msgid "Ordered"
+msgstr "Sipariş verildi"
+
+#: includes/admin/class-prevelstock-admin.php:157 includes/class-prevelstock-privacy.php:160
+msgid "Error"
+msgstr "Hata"
+
+#: includes/admin/class-prevelstock-admin.php:158 includes/class-prevelstock-privacy.php:161
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+#: includes/admin/class-prevelstock-admin.php:183
+msgid "You do not have permission to view this page."
+msgstr "Bu sayfayı görüntüleme izniniz yok."
+
+#: includes/admin/class-prevelstock-admin.php:201
+msgid "Help"
+msgstr "Yardım"
+
+#: includes/admin/class-prevelstock-admin.php:202
+msgid "Documentation"
+msgstr "Belgeler"
+
+#: includes/admin/class-prevelstock-admin.php:203
+msgid "Support"
+msgstr "Destek"
+
+#: includes/admin/class-prevelstock-admin.php:207
+msgid "Sections"
+msgstr "Bölümler"
+
+#: includes/admin/class-prevelstock-admin.php:257
+msgid "Search"
+msgstr "Ara"
+
+#: includes/admin/class-prevelstock-admin.php:306
+msgid "All requests"
+msgstr "Tüm talepler"
+
+#: includes/admin/class-prevelstock-admin.php:331
+msgid "By product and variation"
+msgstr "Ürün ve varyasyona göre"
+
+#: includes/admin/class-prevelstock-admin.php:332
+msgid "The waiting column shows how much of which product and size to reorder."
+msgstr "Bekleyen sütunu hangi üründen ve bedenden ne kadar sipariş vermeniz gerektiğini gösterir."
+
+#: includes/admin/class-prevelstock-admin.php:345
+msgid "Search product"
+msgstr "Ürün ara"
+
+#: includes/admin/class-prevelstock-admin.php:373
+msgid "System"
+msgstr "Sistem"
+
+#: includes/admin/class-prevelstock-admin.php:398
+msgid "Latest 200 entries"
+msgstr "Son 200 kayıt"
+
+#: includes/admin/class-prevelstock-admin.php:404
+msgid "Nothing logged yet"
+msgstr "Henüz kayıt yok"
+
+#: includes/admin/class-prevelstock-admin.php:405
+msgid "Every sent notification and every error appears here."
+msgstr "Gönderilen her bildirim ve her hata burada görünür."
+
+#: includes/admin/class-prevelstock-admin.php:412 includes/class-prevelstock-account.php:163
+msgid "Date"
+msgstr "Tarih"
+
+#: includes/admin/class-prevelstock-admin.php:413
+msgid "Channel"
+msgstr "Kanal"
+
+#: includes/admin/class-prevelstock-admin.php:414
+msgid "Recipient"
+msgstr "Alıcı"
+
+#: includes/admin/class-prevelstock-admin.php:415
+msgid "Result"
+msgstr "Sonuç"
+
+#: includes/admin/class-prevelstock-admin.php:416
+msgid "Message"
+msgstr "İleti"
+
+#: includes/admin/class-prevelstock-admin.php:427
+msgid "OK"
+msgstr "Tamam"
+
+#: includes/admin/class-prevelstock-admin.php:429 includes/class-prevelstock-account.php:155
+msgid "Failed"
+msgstr "Başarısız"
+
+#: includes/admin/class-prevelstock-admin.php:464
+msgid "General"
+msgstr "Genel"
+
+#: includes/admin/class-prevelstock-admin.php:467 includes/class-prevelstock-privacy.php:48 includes/class-prevelstock-privacy.php:61 includes/class-prevelstock-privacy.php:106
+msgid "Stock alerts"
+msgstr "Stok bildirimleri"
+
+#: includes/admin/class-prevelstock-admin.php:467
+msgid "Show the button and accept new alerts."
+msgstr "Düğmeyi göster ve yeni takip kaydı al."
+
+#: includes/admin/class-prevelstock-admin.php:468
+msgid "Automatic sending"
+msgstr "Otomatik gönderim"
+
+#: includes/admin/class-prevelstock-admin.php:468
+msgid "Notify customers as soon as the product is back in stock. When off, alerts wait and you send them from the Requests tab."
+msgstr "Ürün stoğa girer girmez müşterilere haber ver. Kapalıyken kayıtlar bekler, siz Talepler sekmesinden gönderirsiniz."
+
+#: includes/admin/class-prevelstock-admin.php:469
+msgid "Wave multiplier"
+msgstr "Dalga katsayısı"
+
+#: includes/admin/class-prevelstock-admin.php:469
+msgid "When fewer items come back than people are waiting, stock × this number of people are notified first. With enough stock everyone is notified at once."
+msgstr "Bekleyen kişiden az ürün gelirse önce stok × bu sayı kadar kişiye haber verilir. Stok yeterliyse herkese aynı anda haber verilir."
+
+#: includes/admin/class-prevelstock-admin.php:470
+msgid "Hours between waves"
+msgstr "Dalgalar arası saat"
+
+#: includes/admin/class-prevelstock-admin.php:471
+msgid "Notifications per alert"
+msgstr "Kayıt başına bildirim"
+
+#: includes/admin/class-prevelstock-admin.php:471
+msgid "A customer who did not buy is notified again at the next restock, up to this many times. 0 means no limit."
+msgstr "Satın almayan müşteriye bir sonraki stok girişinde, en çok bu kadar kez yeniden haber verilir. 0 sınırsız demektir."
+
+#: includes/admin/class-prevelstock-admin.php:472
+msgid "Messages per person"
+msgstr "Kişi başına ileti"
+
+#: includes/admin/class-prevelstock-admin.php:473
+msgid "Within (hours)"
+msgstr "Süre (saat)"
+
+#: includes/admin/class-prevelstock-admin.php:473
+msgid "Many messages to the same person in a short time annoy customers and lead to spam reports."
+msgstr "Aynı kişiye kısa sürede çok ileti gitmesi müşteriyi rahatsız eder ve istenmeyen ileti şikâyetine yol açar."
+
+#: includes/admin/class-prevelstock-admin.php:474
+msgid "Emails per minute"
+msgstr "Dakikada e-posta"
+
+#: includes/admin/class-prevelstock-admin.php:481 includes/admin/class-prevelstock-list-table.php:48 includes/class-prevelstock-frontend.php:526 includes/class-prevelstock-privacy.php:114 includes/class-prevelstock-queue.php:547
+msgid "Email"
+msgstr "E-posta"
+
+#: includes/admin/class-prevelstock-admin.php:482
+msgid "Leave a text empty to use the default, which is translated into the visitor's language."
+msgstr "Varsayılan metni kullanmak için alanı boş bırakın; ziyaretçiye metnin kendi dilindeki çevirisi gösterilir."
+
+#: includes/admin/class-prevelstock-admin.php:484
+msgid "Email notifications"
+msgstr "E-posta bildirimleri"
+
+#: includes/admin/class-prevelstock-admin.php:485
+msgid "Double opt-in"
+msgstr "Çift onay"
+
+#: includes/admin/class-prevelstock-admin.php:485
+msgid "Send a confirmation email first; the alert starts only after the customer clicks the link. Signed-in customers using their own account email are not asked."
+msgstr "Önce bir onay e-postası gönderilir; takip, müşteri bağlantıya tıkladıktan sonra başlar. Kendi hesabının e-postasını kullanan giriş yapmış müşterilere sorulmaz."
+
+#: includes/admin/class-prevelstock-admin.php:486
+msgid "Subject"
+msgstr "Konu"
+
+#: includes/admin/class-prevelstock-admin.php:487
+msgid "Heading"
+msgstr "Başlık"
+
+#: includes/admin/class-prevelstock-admin.php:488
+msgid "Body"
+msgstr "Gövde"
+
+#: includes/admin/class-prevelstock-admin.php:488
+msgid "Placeholders: {product_card} (image, name, price and button) {name} {product} {variation} {price} {product_url} {button} {unsubscribe} {store}"
+msgstr "Yer belirticiler: {product_card} (görsel, ad, fiyat ve düğme) {name} {product} {variation} {price} {product_url} {button} {unsubscribe} {store}"
+
+#: includes/admin/class-prevelstock-admin.php:489 includes/admin/class-prevelstock-admin.php:536
+msgid "Button label"
+msgstr "Düğme metni"
+
+#: includes/admin/class-prevelstock-admin.php:490
+msgid "From name"
+msgstr "Gönderen adı"
+
+#: includes/admin/class-prevelstock-admin.php:490
+msgid "Empty: the WooCommerce email sender name."
+msgstr "Boş: WooCommerce e-postalarındaki gönderen adı."
+
+#: includes/admin/class-prevelstock-admin.php:491
+msgid "From address"
+msgstr "Gönderen adresi"
+
+#: includes/admin/class-prevelstock-admin.php:491
+msgid "Empty: the WooCommerce email sender address."
+msgstr "Boş: WooCommerce e-postalarındaki gönderen adresi."
+
+#: includes/admin/class-prevelstock-admin.php:492
+msgid "Accent colour"
+msgstr "Vurgu rengi"
+
+#: includes/admin/class-prevelstock-admin.php:492
+msgid "Empty: the WooCommerce email base colour."
+msgstr "Boş: WooCommerce e-postalarının temel rengi."
+
+#: includes/admin/class-prevelstock-admin.php:493
+msgid "Logo width (px)"
+msgstr "Logo genişliği (px)"
+
+#: includes/admin/class-prevelstock-admin.php:498
+msgid "Separate SMTP account"
+msgstr "Ayrı SMTP hesabı"
+
+#: includes/admin/class-prevelstock-admin.php:499
+msgid "Optional. Many mail providers limit daily sending; when stock alerts use up that limit, order emails fail. A separate account keeps them apart."
+msgstr "İsteğe bağlı. Birçok e-posta sağlayıcısı günlük gönderimi sınırlar; stok bildirimleri bu sınırı doldurursa sipariş e-postaları gitmez. Ayrı bir hesap ikisini birbirinden ayırır."
+
+#: includes/admin/class-prevelstock-admin.php:501
+msgid "Use this SMTP account"
+msgstr "Bu SMTP hesabını kullan"
+
+#: includes/admin/class-prevelstock-admin.php:502
+msgid "Host"
+msgstr "Sunucu"
+
+#: includes/admin/class-prevelstock-admin.php:503
+msgid "Port"
+msgstr "Port"
+
+#: includes/admin/class-prevelstock-admin.php:504
+msgid "Encryption (tls or ssl)"
+msgstr "Şifreleme (tls ya da ssl)"
+
+#: includes/admin/class-prevelstock-admin.php:505
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+#: includes/admin/class-prevelstock-admin.php:506
+msgid "Password"
+msgstr "Parola"
+
+#: includes/admin/class-prevelstock-admin.php:507
+msgid "Warn above (emails per day)"
+msgstr "Uyarı sınırı (günlük e-posta)"
+
+#: includes/admin/class-prevelstock-admin.php:507
+msgid "Without a separate account, a warning appears once this many alerts were sent in 24 hours. 0 turns it off."
+msgstr "Ayrı hesap yoksa 24 saatte bu kadar bildirim gönderildiğinde uyarı görünür. 0 uyarıyı kapatır."
+
+#: includes/admin/class-prevelstock-admin.php:519
+msgid "Storefront"
+msgstr "Mağaza görünümü"
+
+#: includes/admin/class-prevelstock-admin.php:520
+msgid "With nothing chosen the button and the form follow your theme. Changes show in the preview at once and on the store after saving."
+msgstr "Hiçbir şey seçilmezse düğme ve form temanıza uyar. Değişiklikler önizlemede hemen, mağazada kaydettikten sonra görünür."
+
+#: includes/admin/class-prevelstock-admin.php:529
+msgid "Form layout"
+msgstr "Form yerleşimi"
+
+#: includes/admin/class-prevelstock-admin.php:532
+msgid "Dialog: opens when the button is clicked"
+msgstr "Pencere: düğmeye tıklanınca açılır"
+
+#: includes/admin/class-prevelstock-admin.php:533
+msgid "Inline: the form is shown on the product page"
+msgstr "Sayfa içinde: form ürün sayfasında görünür"
+
+#: includes/admin/class-prevelstock-admin.php:537
+msgid "Text under the button"
+msgstr "Düğmenin altındaki metin"
+
+#: includes/admin/class-prevelstock-admin.php:537
+msgid "Empty: the default text."
+msgstr "Boş: varsayılan metin."
+
+#: includes/admin/class-prevelstock-admin.php:538
+msgid "Show the text under the button"
+msgstr "Düğmenin altındaki metni göster"
+
+#: includes/admin/class-prevelstock-admin.php:539
+msgid "Form title"
+msgstr "Form başlığı"
+
+#: includes/admin/class-prevelstock-admin.php:540
+msgid "Submit button label"
+msgstr "Gönder düğmesinin metni"
+
+#: includes/admin/class-prevelstock-admin.php:541
+msgid "Bell icon on the button"
+msgstr "Düğmede zil simgesi"
+
+#: includes/admin/class-prevelstock-admin.php:542
+msgid "Button colour"
+msgstr "Düğme rengi"
+
+#: includes/admin/class-prevelstock-admin.php:542
+msgid "Empty: your theme's button."
+msgstr "Boş: temanızın düğmesi."
+
+#: includes/admin/class-prevelstock-admin.php:543
+msgid "Button text colour"
+msgstr "Düğme yazı rengi"
+
+#: includes/admin/class-prevelstock-admin.php:543
+msgid "Empty: black or white, whichever reads better."
+msgstr "Boş: siyah ya da beyazdan hangisi daha iyi okunuyorsa."
+
+#: includes/admin/class-prevelstock-admin.php:544
+msgid "Button colour on hover"
+msgstr "Üzerine gelince düğme rengi"
+
+#: includes/admin/class-prevelstock-admin.php:544
+msgid "Empty: a little darker than the button colour."
+msgstr "Boş: düğme renginden biraz koyu."
+
+#: includes/admin/class-prevelstock-admin.php:550
+msgid "Corners"
+msgstr "Köşeler"
+
+#: includes/admin/class-prevelstock-admin.php:553 includes/admin/class-prevelstock-admin.php:564
+msgid "From the theme"
+msgstr "Temadan"
+
+#: includes/admin/class-prevelstock-admin.php:554
+msgid "Square"
+msgstr "Köşeli"
+
+#: includes/admin/class-prevelstock-admin.php:555
+msgid "Slightly rounded"
+msgstr "Hafif yuvarlak"
+
+#: includes/admin/class-prevelstock-admin.php:556
+msgid "Rounded"
+msgstr "Yuvarlak"
+
+#: includes/admin/class-prevelstock-admin.php:561
+msgid "Button size"
+msgstr "Düğme boyutu"
+
+#: includes/admin/class-prevelstock-admin.php:565
+msgid "Small"
+msgstr "Küçük"
+
+#: includes/admin/class-prevelstock-admin.php:566
+msgid "Medium"
+msgstr "Orta"
+
+#: includes/admin/class-prevelstock-admin.php:567
+msgid "Large"
+msgstr "Büyük"
+
+#: includes/admin/class-prevelstock-admin.php:569
+msgid "Every size keeps a touch area of at least 44 px."
+msgstr "Her boyutta dokunma alanı en az 44 px kalır."
+
+#: includes/admin/class-prevelstock-admin.php:571
+msgid "Full width button"
+msgstr "Tam genişlikte düğme"
+
+#: includes/admin/class-prevelstock-admin.php:572
+msgid "Custom CSS class"
+msgstr "Özel CSS sınıfı"
+
+#: includes/admin/class-prevelstock-admin.php:572
+msgid "Added to the button and the form, so your theme's CSS can style them."
+msgstr "Düğmeye ve forma eklenir; temanızın CSS'i onlara stil verebilir."
+
+#: includes/admin/class-prevelstock-admin.php:573
+msgid "Bell on out-of-stock swatches"
+msgstr "Stokta olmayan seçeneklerde zil"
+
+#: includes/admin/class-prevelstock-admin.php:573
+msgid "For Flatsome variation swatches; has no effect with other themes."
+msgstr "Flatsome varyasyon seçenekleri içindir; başka temalarda etkisi yoktur."
+
+#: includes/admin/class-prevelstock-admin.php:577 includes/admin/class-prevelstock-admin.php:578
+msgid "Preview"
+msgstr "Önizleme"
+
+#: includes/admin/class-prevelstock-admin.php:579
+msgid "Drawn with your theme's styles; a page builder or custom CSS on product pages can still change it there."
+msgstr "Temanızın stilleriyle çizilir; ürün sayfalarındaki bir sayfa oluşturucu ya da özel CSS orada görünümü yine değiştirebilir."
+
+#: includes/admin/class-prevelstock-admin.php:587
+msgid "Consent and tracking"
+msgstr "Onay ve takip"
+
+#: includes/admin/class-prevelstock-admin.php:590
+msgid "Consent text"
+msgstr "Onay metni"
+
+#: includes/admin/class-prevelstock-admin.php:590
+msgid "A link to your privacy policy is allowed."
+msgstr "Gizlilik politikanıza bağlantı verebilirsiniz."
+
+#: includes/admin/class-prevelstock-admin.php:591
+msgid "Consent text version"
+msgstr "Onay metni sürümü"
+
+#: includes/admin/class-prevelstock-admin.php:591
+msgid "Increase it when you change the text; every alert stores the version it was given for."
+msgstr "Metni değiştirdiğinizde artırın; her kayıt hangi sürüme onay verildiğini saklar."
+
+#: includes/admin/class-prevelstock-admin.php:592
+msgid "UTM parameters on links"
+msgstr "Bağlantılarda UTM parametreleri"
+
+#: includes/admin/class-prevelstock-admin.php:592
+msgid "Visits from notifications appear as their own source in analytics."
+msgstr "Bildirimlerden gelen ziyaretler analizde ayrı bir kaynak olarak görünür."
+
+#: includes/admin/class-prevelstock-admin.php:593
+msgid "Delete data on uninstall"
+msgstr "Kaldırırken verileri sil"
+
+#: includes/admin/class-prevelstock-admin.php:593
+msgid "Remove all alerts, logs and settings when the plugin is deleted."
+msgstr "Eklenti silindiğinde bütün takip kayıtlarını, günlükleri ve ayarları kaldır."
+
+#: includes/admin/class-prevelstock-admin.php:605
+msgid "Save settings"
+msgstr "Ayarları kaydet"
+
+#: includes/admin/class-prevelstock-admin.php:762
+msgid "On"
+msgstr "Açık"
+
+#: includes/admin/class-prevelstock-admin.php:763
+msgid "Off"
+msgstr "Kapalı"
+
+#: includes/admin/class-prevelstock-admin.php:841
+msgid "Set in wp-config.php"
+msgstr "wp-config.php içinde tanımlı"
+
+#: includes/admin/class-prevelstock-admin.php:842
+msgid "The value comes from a wp-config.php constant; it cannot be changed here and is never written to the database."
+msgstr "Değer wp-config.php sabitinden geliyor; buradan değiştirilemez ve veritabanına yazılmaz."
+
+#: includes/admin/class-prevelstock-admin.php:857
+msgid "Saved. Type a new value to change it."
+msgstr "Kaydedildi. Değiştirmek için yeni değeri yazın."
+
+#: includes/admin/class-prevelstock-admin.php:945
+msgid "You are not allowed to change these settings. Ask a store manager or administrator."
+msgstr "Bu ayarları değiştirme izniniz yok. Bir mağaza yöneticisinden ya da site yöneticisinden isteyin."
+
+#: includes/admin/class-prevelstock-admin.php:1156
+msgid "Update Prevel Stock Notifier Pro to 1.1.0 or newer to send WhatsApp notifications again. Your WhatsApp settings and alerts are kept."
+msgstr "WhatsApp bildirimlerini yeniden göndermek için Prevel Stock Notifier Pro'yu 1.1.0 ya da üstüne güncelleyin. WhatsApp ayarlarınız ve takip kayıtlarınız korunur."
+
+#: includes/admin/class-prevelstock-admin.php:1166
+msgid "WhatsApp notifications are now part of Prevel Stock Notifier Pro. Your WhatsApp settings and alerts are kept."
+msgstr "WhatsApp bildirimleri artık Prevel Stock Notifier Pro'nun parçası. WhatsApp ayarlarınız ve takip kayıtlarınız korunur."
+
+#: includes/admin/class-prevelstock-admin.php:1168
+msgid "Dismiss"
+msgstr "Kapat"
+
+#: includes/admin/class-prevelstock-admin.php:1202 includes/class-prevelstock-account.php:219
+msgid "This page has expired. Reload and try again."
+msgstr "Bu sayfanın süresi doldu. Sayfayı yenileyip yeniden deneyin."
+
+#: includes/admin/class-prevelstock-admin.php:1204
+msgid "Settings saved."
+msgstr "Ayarlar kaydedildi."
+
+#. translators: %d: number of alerts
+#: includes/admin/class-prevelstock-admin.php:1217
+msgid "%d alert queued for sending. Delivery takes about a minute."
+msgid_plural "%d alerts queued for sending. Delivery takes about a minute."
+msgstr[0] "%d kayıt gönderim kuyruğuna alındı. Gönderim yaklaşık bir dakika sürer."
+msgstr[1] "%d kayıt gönderim kuyruğuna alındı. Gönderim yaklaşık bir dakika sürer."
+
+#. translators: %d: number of alerts
+#: includes/admin/class-prevelstock-admin.php:1220
+msgid "%d alert updated."
+msgid_plural "%d alerts updated."
+msgstr[0] "%d kayıt güncellendi."
+msgstr[1] "%d kayıt güncellendi."
+
+#. translators: %d: number of skipped alerts
+#: includes/admin/class-prevelstock-admin.php:1227
+msgid "%d skipped: no address on the chosen channel."
+msgid_plural "%d skipped: no address on the chosen channel."
+msgstr[0] "%d atlandı: seçilen kanalda adres yok."
+msgstr[1] "%d atlandı: seçilen kanalda adres yok."
+
+#: includes/admin/class-prevelstock-admin.php:1237
+msgid "Action Scheduler is not available, so no notifications can be sent. It ships with WooCommerce; check that WooCommerce is active."
+msgstr "Action Scheduler kullanılamıyor, bu yüzden bildirim gönderilemez. WooCommerce ile birlikte gelir; WooCommerce'in etkin olduğunu denetleyin."
+
+#. translators: %d: emails sent in the last 24 hours
+#: includes/admin/class-prevelstock-admin.php:1268
+msgid "%d alert emails were sent in the last 24 hours through the store's own mail account, which order emails also use. A separate SMTP account in Settings keeps order emails safe on busy days."
+msgstr "Son 24 saatte %d bildirim e-postası, sipariş e-postalarının da kullandığı mağaza e-posta hesabından gönderildi. Ayarlar sekmesindeki ayrı bir SMTP hesabı yoğun günlerde sipariş e-postalarını korur."
+
+#: includes/admin/class-prevelstock-list-table.php:46 includes/admin/class-prevelstock-report-table.php:42 includes/class-prevelstock-account.php:161 includes/class-prevelstock-link.php:91 includes/class-prevelstock-privacy.php:110
+msgid "Product"
+msgstr "Ürün"
+
+#: includes/admin/class-prevelstock-list-table.php:47 includes/admin/class-prevelstock-report-table.php:43 includes/class-prevelstock-account.php:162
+msgid "Variation"
+msgstr "Varyasyon"
+
+#: includes/admin/class-prevelstock-list-table.php:49 includes/class-prevelstock-privacy.php:118
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/admin/class-prevelstock-list-table.php:50
+msgid "Score"
+msgstr "Puan"
+
+#: includes/admin/class-prevelstock-list-table.php:51 includes/class-prevelstock-privacy.php:126
+msgid "Created"
+msgstr "Oluşturulma"
+
+#: includes/admin/class-prevelstock-list-table.php:52 includes/class-prevelstock-account.php:164 includes/class-prevelstock-privacy.php:122
+msgid "Status"
+msgstr "Durum"
+
+#: includes/admin/class-prevelstock-list-table.php:106
+msgid "Send now by email"
+msgstr "Şimdi e-postayla gönder"
+
+#: includes/admin/class-prevelstock-list-table.php:116
+msgid "Move back to waiting"
+msgstr "Beklemeye al"
+
+#: includes/admin/class-prevelstock-list-table.php:117
+msgid "Cancel alert"
+msgstr "Takibi iptal et"
+
+#: includes/admin/class-prevelstock-list-table.php:118
+msgid "Delete permanently"
+msgstr "Kalıcı olarak sil"
+
+#: includes/admin/class-prevelstock-list-table.php:140 includes/admin/class-prevelstock-report-table.php:89
+msgid "All"
+msgstr "Tümü"
+
+#. translators: %d: product ID
+#: includes/admin/class-prevelstock-list-table.php:249
+msgid "(deleted product #%d)"
+msgstr "(silinmiş ürün #%d)"
+
+#: includes/admin/class-prevelstock-list-table.php:258
+msgid "in stock"
+msgstr "stokta"
+
+#: includes/admin/class-prevelstock-list-table.php:259
+msgid "out of stock"
+msgstr "stok yok"
+
+#: includes/admin/class-prevelstock-list-table.php:271
+msgid "Visitors cannot open this page; no notification is sent."
+msgstr "Ziyaretçiler bu sayfayı açamaz; bildirim gönderilmez."
+
+#: includes/admin/class-prevelstock-list-table.php:272 includes/admin/class-prevelstock-report-table.php:281
+msgid "not published"
+msgstr "yayında değil"
+
+#: includes/admin/class-prevelstock-list-table.php:278 includes/admin/class-prevelstock-report-table.php:275
+msgid "Edit product"
+msgstr "Ürünü düzenle"
+
+#: includes/admin/class-prevelstock-list-table.php:304 includes/admin/class-prevelstock-report-table.php:304
+msgid "whole product"
+msgstr "ürünün tamamı"
+
+#: includes/admin/class-prevelstock-list-table.php:341
+msgid "no consent"
+msgstr "onay yok"
+
+#: includes/admin/class-prevelstock-list-table.php:362
+msgid "email"
+msgstr "e-posta"
+
+#: includes/admin/class-prevelstock-list-table.php:390
+msgid "clicked"
+msgstr "tıkladı"
+
+#: includes/admin/class-prevelstock-list-table.php:429
+msgid "No email address"
+msgstr "E-posta adresi yok"
+
+#: includes/admin/class-prevelstock-list-table.php:446
+msgid "No alerts yet."
+msgstr "Henüz takip kaydı yok."
+
+#: includes/admin/class-prevelstock-report-table.php:47
+msgid "Stock"
+msgstr "Stok"
+
+#: includes/admin/class-prevelstock-report-table.php:90 includes/class-prevelstock-frontend.php:176
+msgid "Out of stock"
+msgstr "Stokta yok"
+
+#: includes/admin/class-prevelstock-report-table.php:91
+msgid "In stock"
+msgstr "Stokta var"
+
+#: includes/admin/class-prevelstock-report-table.php:270
+msgid "View requests"
+msgstr "Talepleri görüntüle"
+
+#: includes/admin/class-prevelstock-report-table.php:326
+msgid "yes"
+msgstr "var"
+
+#: includes/admin/class-prevelstock-report-table.php:356
+msgid "No data yet."
+msgstr "Henüz veri yok."
+
+#: includes/class-prevelstock-account.php:24
+msgctxt "My Account endpoint slug"
+msgid "stock-alerts"
+msgstr "stok-takip"
+
+#: includes/class-prevelstock-account.php:124 includes/class-prevelstock-account.php:131
+msgid "My Stock Alerts"
+msgstr "Takip ettiklerim"
+
+#: includes/class-prevelstock-account.php:145
+msgid "You are not following any products yet. Use the back-in-stock button on any out-of-stock product."
+msgstr "Henüz takip ettiğiniz ürün yok. Stokta olmayan bir üründe bildirim düğmesini kullanabilirsiniz."
+
+#: includes/class-prevelstock-account.php:150
+msgid "Waiting for email confirmation"
+msgstr "E-posta onayı bekleniyor"
+
+#: includes/class-prevelstock-account.php:152
+msgid "Sending"
+msgstr "Gönderiliyor"
+
+#: includes/class-prevelstock-account.php:154
+msgid "Purchased"
+msgstr "Satın alındı"
+
+#: includes/class-prevelstock-account.php:182
+msgid "in stock now"
+msgstr "şu an stokta"
+
+#: includes/class-prevelstock-account.php:194 includes/class-prevelstock-frontend.php:756
+msgid "Stop following"
+msgstr "Takip etmeyi bırak"
+
+#: includes/class-prevelstock-account.php:240
+msgid "You have stopped following this product."
+msgstr "Bu ürünü artık takip etmiyorsunuz."
+
+#: includes/class-prevelstock-email.php:97 includes/class-prevelstock-subscription.php:67
+msgid "Product not found."
+msgstr "Ürün bulunamadı."
+
+#: includes/class-prevelstock-email.php:154
+msgid "wp_mail returned failure."
+msgstr "wp_mail başarısız döndü."
+
+#. translators: %s: product name
+#: includes/class-prevelstock-email.php:197
+msgid "Please confirm your stock alert for %s"
+msgstr "%s için stok takibinizi onaylayın"
+
+#: includes/class-prevelstock-email.php:198
+msgid "Confirm your alert"
+msgstr "Takibinizi onaylayın"
+
+#. translators: %s: product name
+#: includes/class-prevelstock-email.php:201
+msgid "You asked to be notified when %s is back in stock. Please confirm your email address so we can send you the alert."
+msgstr "%s stoğa geldiğinde haber almak istediniz. Bildirimi gönderebilmemiz için lütfen e-posta adresinizi onaylayın."
+
+#: includes/class-prevelstock-email.php:208
+msgid "Confirm my alert"
+msgstr "Takibimi onayla"
+
+#: includes/class-prevelstock-email.php:210
+msgid "If you did not ask for this, ignore this email; no alert will be sent."
+msgstr "Bunu siz istemediyseniz bu e-postayı yok sayın; bildirim gönderilmez."
+
+#: includes/class-prevelstock-email.php:236
+msgid "Confirmation email sent."
+msgstr "Onay e-postası gönderildi."
+
+#: includes/class-prevelstock-email.php:236
+msgid "Confirmation email could not be sent."
+msgstr "Onay e-postası gönderilemedi."
+
+#. translators: Link text that replaces {unsubscribe} in the email body: "You can stop these alerts {unsubscribe}."
+#: includes/class-prevelstock-email.php:263
+msgid "here"
+msgstr "buradan"
+
+#. translators: Stands in for {name} in the email greeting "Hi {name}," when the customer's name is unknown, as in "Hi there,". Use a polite generic form of address (for example "valued customer"), not a word meaning "in that place".
+#: includes/class-prevelstock-email.php:274
+msgid "there"
+msgstr "değerli müşterimiz"
+
+#: includes/class-prevelstock-frontend.php:137
+msgid "Sorry, you are not allowed to view this page."
+msgstr "Bu sayfayı görüntüleme yetkiniz yok."
+
+#: includes/class-prevelstock-frontend.php:279
+msgid "Saving…"
+msgstr "Kaydediliyor…"
+
+#: includes/class-prevelstock-frontend.php:280 includes/class-prevelstock-subscription.php:57 includes/class-prevelstock-subscription.php:99
+msgid "Enter a valid email address."
+msgstr "Geçerli bir e-posta adresi girin."
+
+#: includes/class-prevelstock-frontend.php:281
+msgid "Please tick the consent box to continue."
+msgstr "Devam etmek için onay kutusunu işaretleyin."
+
+#: includes/class-prevelstock-frontend.php:282
+msgid "Something went wrong. Please try again."
+msgstr "Bir sorun oluştu. Lütfen yeniden deneyin."
+
+#: includes/class-prevelstock-frontend.php:283
+msgid "Connection error. Please try again."
+msgstr "Bağlantı hatası. Lütfen yeniden deneyin."
+
+#: includes/class-prevelstock-frontend.php:284
+msgid "Something went wrong. Please reload the page."
+msgstr "Bir sorun oluştu. Lütfen sayfayı yenileyin."
+
+#: includes/class-prevelstock-frontend.php:509
+msgid "Close"
+msgstr "Kapat"
+
+#: includes/class-prevelstock-frontend.php:601
+msgid "Your session has expired. Please try again."
+msgstr "Oturumunuzun süresi doldu. Lütfen yeniden deneyin."
+
+#: includes/class-prevelstock-frontend.php:608
+msgid "The notification system is currently disabled."
+msgstr "Bildirim sistemi şu anda etkisiz."
+
+#: includes/class-prevelstock-frontend.php:634
+msgid "Almost done: we have sent you an email. Click the link in it to confirm your alert."
+msgstr "Az kaldı: size bir e-posta gönderdik. Takibinizi onaylamak için içindeki bağlantıya tıklayın."
+
+#: includes/class-prevelstock-frontend.php:636
+msgid "You are on the list. We will let you know as soon as it is back in stock."
+msgstr "Kaydınız alındı. Ürün stoğa girdiğinde haber vereceğiz."
+
+#: includes/class-prevelstock-frontend.php:638
+msgid "You are already on the list. Your details have been updated."
+msgstr "Zaten listedesiniz. Bilgileriniz güncellendi."
+
+#: includes/class-prevelstock-frontend.php:682 includes/class-prevelstock-frontend.php:799 includes/class-prevelstock-frontend.php:826
+msgid "The link is invalid or this alert has already been cancelled."
+msgstr "Bağlantı geçersiz ya da bu takip zaten bırakılmış."
+
+#: includes/class-prevelstock-frontend.php:683 includes/class-prevelstock-frontend.php:800
+msgid "Alert cancelled"
+msgstr "Takip bırakıldı"
+
+#: includes/class-prevelstock-frontend.php:694
+msgid "Yes, stop notifying me"
+msgstr "Evet, bildirimleri durdur"
+
+#: includes/class-prevelstock-frontend.php:698
+msgid "Do you want to stop receiving notifications for this product?"
+msgstr "Bu ürün için bildirim almayı bırakmak istiyor musunuz?"
+
+#: includes/class-prevelstock-frontend.php:716
+msgid "Stop notifications"
+msgstr "Bildirimleri durdur"
+
+#: includes/class-prevelstock-frontend.php:754
+msgid "You were following this product. It is back in stock."
+msgstr "Takip ettiğiniz bu ürün stoğa geldi."
+
+#: includes/class-prevelstock-frontend.php:798
+msgid "Done. You will no longer receive notifications for this product."
+msgstr "Tamam. Bu ürün için artık bildirim almayacaksınız."
+
+#: includes/class-prevelstock-frontend.php:822
+msgid "Thank you, your alert is confirmed. We will let you know as soon as the product is back in stock."
+msgstr "Teşekkürler, takibiniz onaylandı. Ürün stoğa girer girmez size haber vereceğiz."
+
+#: includes/class-prevelstock-frontend.php:824
+msgid "This alert is already confirmed."
+msgstr "Bu takip zaten onaylanmış."
+
+#: includes/class-prevelstock-frontend.php:833
+msgid "Back to the product"
+msgstr "Ürüne dön"
+
+#: includes/class-prevelstock-frontend.php:839
+msgid "Stock alert"
+msgstr "Stok bildirimi"
+
+#. translators: %d: order number
+#: includes/class-prevelstock-orders.php:208
+msgid "Converted: order #%d"
+msgstr "Dönüştü: sipariş #%d"
+
+#. translators: %d: order number
+#: includes/class-prevelstock-orders.php:226
+msgid "Bought before being notified, alert closed: order #%d"
+msgstr "Bildirimden önce satın aldı, takip kapandı: sipariş #%d"
+
+#: includes/class-prevelstock-privacy.php:37
+msgid "When you ask to be notified about an out-of-stock product, we store the email address you enter, the product, the language of the page, and the time and IP address of your consent. We use them only to tell you when the product is back in stock, and keep them until you unsubscribe or ask us to delete them."
+msgstr "Stokta olmayan bir ürün için haber almak istediğinizde girdiğiniz e-posta adresini, ürünü, sayfanın dilini, onayınızın zamanını ve IP adresini saklarız. Bunları yalnız ürün stoğa geldiğinde size haber vermek için kullanır, takibi bırakana ya da silinmesini isteyene kadar saklarız."
+
+#: includes/class-prevelstock-privacy.php:130
+msgid "Sent"
+msgstr "Gönderildi"
+
+#: includes/class-prevelstock-privacy.php:134
+msgid "Consent IP"
+msgstr "Onay IP adresi"
+
+#: includes/class-prevelstock-queue.php:166 includes/class-prevelstock-queue.php:168 includes/class-prevelstock-queue.php:483 includes/class-prevelstock-queue.php:485
+msgid "The product has been deleted."
+msgstr "Ürün silinmiş."
+
+#: includes/class-prevelstock-queue.php:205
+msgid "Product went out of stock again; the alert is active once more."
+msgstr "Ürün yeniden stoktan düştü; takip tekrar etkin."
+
+#: includes/class-prevelstock-queue.php:493
+msgid "The product is not published, so no notification was sent."
+msgstr "Ürün yayında olmadığı için bildirim gönderilmedi."
+
+#: includes/class-prevelstock-queue.php:500
+msgid "Out of stock again at send time; the alert is waiting again."
+msgstr "Gönderim anında yine stokta yok; takip yeniden bekliyor."
+
+#: includes/class-prevelstock-queue.php:506
+msgid "Per-person message limit reached; sending postponed."
+msgstr "Kişi başına ileti sınırına ulaşıldı; gönderim ertelendi."
+
+#: includes/class-prevelstock-queue.php:674
+msgid "Could not be delivered through any channel."
+msgstr "Hiçbir kanaldan iletilemedi."
+
+#: includes/class-prevelstock-requirements.php:56
+msgid "Prevel Stock Notifier for WooCommerce is paused until these are fixed:"
+msgstr "Prevel Stock Notifier for WooCommerce bunlar düzelene kadar duraklatıldı:"
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: includes/class-prevelstock-requirements.php:77
+msgid "PHP %1$s or newer is required. This site runs PHP %2$s."
+msgstr "PHP %1$s ya da üstü gerekli. Bu site PHP %2$s çalıştırıyor."
+
+#. translators: 1: required WordPress version, 2: current WordPress version.
+#: includes/class-prevelstock-requirements.php:80
+msgid "WordPress %1$s or newer is required. This site runs WordPress %2$s."
+msgstr "WordPress %1$s ya da üstü gerekli. Bu site WordPress %2$s çalıştırıyor."
+
+#. translators: 1: required WooCommerce version, 2: current WooCommerce version.
+#: includes/class-prevelstock-requirements.php:83
+msgid "WooCommerce %1$s or newer is required. This site runs WooCommerce %2$s."
+msgstr "WooCommerce %1$s ya da üstü gerekli. Bu site WooCommerce %2$s çalıştırıyor."
+
+#: includes/class-prevelstock-requirements.php:85
+msgid "WooCommerce must be installed and active."
+msgstr "WooCommerce kurulu ve etkin olmalı."
+
+#. translators: {product} is replaced with the product name. Keep the braces.
+#: includes/class-prevelstock-settings.php:137
+msgid "Back in stock: {product}"
+msgstr "Takip ettiğiniz ürün stoğa geldi: {product}"
+
+#: includes/class-prevelstock-settings.php:138
+msgid "It is back in stock"
+msgstr "Beklediğiniz ürün geldi"
+
+#. translators: Email body. Keep the placeholders in braces exactly as they are.
+#: includes/class-prevelstock-settings.php:140
+msgid ""
+"Hi {name},\n"
+"\n"
+"The product you asked about is back in stock.\n"
+"\n"
+"{product_card}\n"
+"\n"
+"<span class=\"prevelstock-small\">Stock may be limited. Not interested any more? You can stop these alerts {unsubscribe}.</span>"
+msgstr ""
+"Merhaba {name},\n"
+"\n"
+"Takip ettiğiniz ürün yeniden stoklarımızda.\n"
+"\n"
+"{product_card}\n"
+"\n"
+"<span class=\"prevelstock-small\">Stoklar sınırlı olabilir. İlgilenmiyorsanız takibinizi {unsubscribe} bırakabilirsiniz.</span>"
+
+#: includes/class-prevelstock-settings.php:141
+msgid "View product"
+msgstr "Ürünü görüntüle"
+
+#: includes/class-prevelstock-settings.php:142
+msgid "I agree to be notified by email when this product is back in stock, and to my email address being processed for this purpose."
+msgstr "Bu ürün stoğa geldiğinde e-posta ile bilgilendirilmemi, bunun için e-posta adresimin işlenmesini kabul ediyorum."
+
+#: includes/class-prevelstock-settings.php:143
+msgid "Get notified when it is back"
+msgstr "Gelince haber verelim"
+
+#: includes/class-prevelstock-settings.php:144
+msgid "Notify me when available"
+msgstr "Stoğa gelince haber ver"
+
+#: includes/class-prevelstock-settings.php:145
+msgid "We will let you know as soon as it is back in stock. Free of charge."
+msgstr "Ürün stoğa girer girmez size haber vereceğiz. Ücretsizdir."
+
+#: includes/class-prevelstock-settings.php:146
+msgid "Notify me"
+msgstr "Beni haberdar et"
+
+#: includes/class-prevelstock-subscription.php:61
+msgid "You must tick the consent box to continue."
+msgstr "Devam etmek için onay kutusunu işaretlemeniz gerekiyor."
+
+#: includes/class-prevelstock-subscription.php:72
+msgid "This product is in stock right now. You can order it directly."
+msgstr "Bu ürün şu an stokta. Doğrudan sipariş verebilirsiniz."
+
+#: includes/class-prevelstock-subscription.php:84
+msgid "Enter a valid phone number, including the country code."
+msgstr "Ülke koduyla birlikte geçerli bir telefon numarası girin."
+
+#: includes/class-prevelstock-subscription.php:206
+msgid "Could not save your request, please try again."
+msgstr "Talebiniz kaydedilemedi, lütfen yeniden deneyin."
+
+#: includes/class-prevelstock-subscription.php:285
+msgid "Email address confirmed."
+msgstr "E-posta adresi onaylandı."
+
+#: includes/class-prevelstock-subscription.php:563
+msgid "Too many requests from this connection. Please try again later."
+msgstr "Bu bağlantıdan çok fazla istek geldi. Lütfen biraz sonra yeniden deneyin."

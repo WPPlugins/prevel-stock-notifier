@@ -1,0 +1,136 @@
+/*
+ * Stock Notifier admin additions on top of the Prevel UI kit.
+ * Every rule lives under .prsn-app (our screen only).
+ */
+
+/* WordPress list tables inside a card */
+.prsn-app .prsn-card--tablo .prsn-card__body {
+	padding-top: var(--prsn-s4);
+	overflow-x: auto;
+}
+
+.prsn-app .prsn-card--tablo .wp-list-table {
+	border: 1px solid var(--prsn-line);
+	box-shadow: none;
+}
+
+.prsn-app .prsn-card--tablo .wp-list-table thead th,
+.prsn-app .prsn-card--tablo .wp-list-table tfoot th {
+	font-weight: 600;
+	color: var(--prsn-ink-2);
+}
+
+.prsn-app .prsn-card--tablo .subsubsub {
+	margin: 0 0 var(--prsn-s3);
+}
+
+.prsn-app .prsn-card--tablo .subsubsub .current {
+	color: var(--prsn-ink);
+	font-weight: 600;
+}
+
+.prsn-app .prsn-card--tablo .wp-list-table a,
+.prsn-app .prsn-card--tablo .subsubsub a {
+	color: var(--prsn-ink);
+}
+
+/* Inline state text: muted tones only, as the kit requires */
+.prsn-app .prsn-durum {
+	font-weight: 600;
+}
+
+.prsn-app .prsn-durum--ok {
+	color: #2f5d0a;
+}
+
+.prsn-app .prsn-durum--danger {
+	color: var(--prsn-danger);
+}
+
+.prsn-app .prsn-badge--neutral {
+	color: var(--prsn-ink-2);
+}
+
+/* Number and colour inputs */
+.prsn-app .prsn-input--sayi {
+	max-width: 120px;
+}
+
+.prsn-app .prsn-renk {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--prsn-s2);
+}
+
+.prsn-app .prsn-renk__ornek {
+	width: 32px;
+	height: 32px;
+	border: 1px solid var(--prsn-line-strong);
+	border-radius: 6px;
+	flex: 0 0 auto;
+}
+
+.prsn-app .prsn-input--renk {
+	max-width: 120px;
+	font-family: var(--prsn-font-mono);
+}
+
+/* Toggle text follows the state: On when checked, Off when not */
+.prsn-app .prsn-toggle input:checked ~ .prsn-toggle__off,
+.prsn-app .prsn-toggle input:not(:checked) ~ .prsn-toggle__on {
+	display: none;
+}
+
+/* Variation under the product name on narrow screens, where the Variation column is folded away. */
+.prsn-app .prsn-mobil-varyant {
+	display: none;
+}
+
+@media (max-width: 782px) {
+	.prsn-app .prsn-mobil-varyant {
+		display: block;
+		color: #50575e;
+	}
+}
+
+/* Storefront design: fields with a live preview beside them */
+.prsn-app .prsn-tasarim {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(300px, 400px);
+	gap: var(--prsn-s5, 24px);
+	align-items: start;
+}
+
+.prsn-app .prsn-tasarim__onizleme {
+	position: sticky;
+	top: 46px;
+}
+
+.prsn-app .prsn-tasarim__onizleme iframe {
+	display: block;
+	width: 100%;
+	height: 560px;
+	margin: var(--prsn-s2, 8px) 0;
+	border: 1px solid var(--prsn-line-strong);
+	border-radius: 8px;
+	background: #fff;
+}
+
+.prsn-app .prsn-tasarim__uyari {
+	margin: 0 0 var(--prsn-s3, 12px);
+	padding: var(--prsn-s2, 8px) var(--prsn-s3, 12px);
+	border-radius: 6px;
+	background: var(--prsn-warning-soft);
+	color: var(--prsn-warning);
+	font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+	.prsn-app .prsn-tasarim {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.prsn-app .prsn-tasarim__onizleme {
+		position: static;
+	}
+}

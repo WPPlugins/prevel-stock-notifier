@@ -1,0 +1,16 @@
+<wpml-config>
+	<admin-texts>
+		<key name="prevelstock_settings">
+			<key name="eposta_konu" />
+			<key name="eposta_baslik" />
+			<key name="eposta_govde" />
+			<key name="eposta_buton_metin" />
+			<key name="eposta_gonderen_ad" />
+			<key name="kvkk_metin" />
+			<key name="modal_baslik" />
+			<key name="buton_metin" />
+			<key name="buton_alt_metin" />
+			<key name="form_gonder_metin" />
+		</key>
+	</admin-texts>
+</wpml-config>

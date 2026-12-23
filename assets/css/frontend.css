@@ -1,0 +1,427 @@
+/*
+ * Prevel Stock Notifier · storefront.
+ *
+ * Design (Quality Standard § 13). With no setting chosen the button wears the theme's own button
+ * classes (button alt wp-element-button, like WooCommerce's add-to-cart button) and this file adds
+ * only layout: the theme decides colour, corners and type. A colour chosen in the settings switches
+ * to our own look (.prevelstock-renk), coloured through CSS variables printed from the settings.
+ * Corner and size choices are classes (.prevelstock-kose-*, .prevelstock-boyut-*).
+ *
+ * No !important. The button and submit rules repeat the class (0,4,0) so they win over WooCommerce's
+ * ".woocommerce button.button.alt" (0,3,1) and theme rules of that weight.
+ *
+ * The bell badge on Flatsome variation swatches is CSS only: the theme marks out-of-stock
+ * swatches with .disabled; markup is not touched, so other themes are simply unaffected.
+ */
+
+/* Bell badge on out-of-stock swatches (Flatsome) */
+.prevelstock-bell .ux-swatch.disabled,
+.prevelstock-bell .ux-swatch--label.disabled {
+	position: relative;
+	cursor: pointer;
+	pointer-events: auto;
+}
+
+.prevelstock-bell .ux-swatch.disabled::before {
+	content: "";
+	position: absolute;
+	top: -8px;
+	right: -8px;
+	width: 16px;
+	height: 16px;
+	background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d1d1f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9'/%3E%3Cpath d='M10.3 21a1.94 1.94 0 0 0 3.4 0'/%3E%3C/svg%3E") center / 10px 10px no-repeat;
+	border: 1px solid #c9c9cf;
+	border-radius: 50%;
+	z-index: 2;
+	pointer-events: none;
+}
+
+/* Back-in-stock button: layout only, the theme or the settings give the look */
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 9px;
+	box-sizing: border-box;
+	width: var(--prevelstock-btn-width, 100%);
+	max-width: 100%;
+	min-height: 44px;
+	margin: 12px 0;
+	float: none;
+	text-align: center;
+	cursor: pointer;
+}
+
+.prevelstock-btn .prevelstock-bell-ikon {
+	display: inline-flex;
+	flex: 0 0 auto;
+}
+
+.prevelstock-btn .prevelstock-bell-ikon svg {
+	width: 18px;
+	height: 18px;
+}
+
+/* Own look: a colour was chosen in the settings */
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-renk,
+.prevelstock-gonder.prevelstock-gonder.prevelstock-gonder.prevelstock-renk {
+	padding: 15px 22px;
+	font-family: inherit;
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: 0;
+	color: var(--prevelstock-btn-fg, #fff);
+	background: var(--prevelstock-btn-bg, #1d1d1f);
+	background-image: none;
+	border: 0;
+	border-radius: 6px;
+	box-shadow: none;
+	text-transform: none;
+	text-shadow: none;
+	transition: background-color .15s ease;
+}
+
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-renk:hover,
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-renk:focus-visible,
+.prevelstock-gonder.prevelstock-gonder.prevelstock-gonder.prevelstock-renk:hover,
+.prevelstock-gonder.prevelstock-gonder.prevelstock-gonder.prevelstock-renk:focus-visible {
+	color: var(--prevelstock-btn-fg, #fff);
+	background: var(--prevelstock-btn-bg-hover, #000);
+}
+
+.prevelstock-btn.prevelstock-renk:focus-visible,
+.prevelstock-gonder.prevelstock-renk:focus-visible {
+	outline: 2px solid var(--prevelstock-btn-bg, #1d1d1f);
+	outline-offset: 2px;
+}
+
+/* Corners */
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-kose-kare,
+.prevelstock-gonder.prevelstock-gonder.prevelstock-gonder.prevelstock-kose-kare {
+	border-radius: 0;
+}
+
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-kose-hafif,
+.prevelstock-gonder.prevelstock-gonder.prevelstock-gonder.prevelstock-kose-hafif {
+	border-radius: 6px;
+}
+
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-kose-yuvarlak,
+.prevelstock-gonder.prevelstock-gonder.prevelstock-gonder.prevelstock-kose-yuvarlak {
+	border-radius: 999px;
+}
+
+/* Sizes: every size keeps the 44 px touch area */
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-boyut-kucuk {
+	min-height: 44px;
+	padding: 10px 16px;
+	font-size: 13px;
+}
+
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-boyut-orta {
+	min-height: 48px;
+	padding: 15px 22px;
+	font-size: 15px;
+}
+
+.prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-boyut-buyuk {
+	min-height: 56px;
+	padding: 18px 28px;
+	font-size: 17px;
+}
+
+/* Small reassurance line under the button */
+.prevelstock-not {
+	margin: -4px 0 14px;
+	font-size: 12.5px;
+	opacity: .75;
+	text-align: center;
+}
+
+/* Button added under the variation form when the chosen variation is out of stock */
+.prevelstock-varyasyon {
+	clear: both;
+	width: 100%;
+	padding-top: 12px;
+}
+
+/* Strip for visitors arriving from a notification */
+.prevelstock-serit {
+	background: rgba(0, 0, 0, .04);
+	color: inherit;
+	border-left: 3px solid currentColor;
+	border-radius: 4px;
+	padding: 10px 15px;
+	margin: 0 0 18px;
+	font-size: 14px;
+}
+
+.prevelstock-serit a {
+	color: inherit;
+	text-decoration: underline;
+	margin-left: 6px;
+}
+
+/* Dialog */
+.prevelstock-katman {
+	display: none;
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	background: rgba(0, 0, 0, .45);
+	padding: 20px;
+	overflow-y: auto;
+}
+
+.prevelstock-katman.acik {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.prevelstock-modal {
+	position: relative;
+	box-sizing: border-box;
+	background: var(--wp--preset--color--base, #fff);
+	color: var(--wp--preset--color--contrast, #1d1d1f);
+	border-radius: 8px;
+	padding: 24px;
+	width: 100%;
+	max-width: 420px;
+	box-shadow: 0 8px 28px rgba(0, 0, 0, .16);
+}
+
+.prevelstock-modal h3 {
+	margin: 0 0 4px;
+	font-size: 18px;
+}
+
+.prevelstock-urun {
+	margin: 0 0 16px;
+	font-size: 13px;
+	opacity: .75;
+}
+
+.prevelstock-urun:empty {
+	display: none;
+}
+
+.prevelstock-modal .prevelstock-kapat {
+	position: absolute;
+	top: 6px;
+	right: 8px;
+	min-width: 44px;
+	min-height: 44px;
+	margin: 0;
+	padding: 0;
+	background: none;
+	border: 0;
+	box-shadow: none;
+	font-size: 26px;
+	line-height: 1;
+	color: inherit;
+	opacity: .7;
+	cursor: pointer;
+}
+
+/* Channel note under the title (an extension may print one) */
+.prevelstock-kanal {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	margin: 0 0 16px;
+	padding: 8px 11px;
+	background: rgba(0, 0, 0, .05);
+	border-radius: 6px;
+	font-size: 12.5px;
+	font-weight: 600;
+}
+
+.prevelstock-alan {
+	margin: 0 0 12px;
+}
+
+.prevelstock-alan label,
+.prevelstock-alan .prevelstock-etiket {
+	display: block;
+	font-size: 12.5px;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.prevelstock-modal .prevelstock-alan input,
+.prevelstock-modal .prevelstock-alan select {
+	width: 100%;
+	min-height: 44px;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 10px 12px;
+	border: 1px solid #b9b9c0;
+	border-radius: 5px;
+	background: #fff;
+	color: #1d1d1f;
+	font-size: 14px;
+	font-family: inherit;
+	box-shadow: none;
+}
+
+.prevelstock-ipucu {
+	margin: -4px 0 14px;
+	font-size: 12px;
+	line-height: 1.4;
+	opacity: .75;
+}
+
+.prevelstock-onay {
+	display: flex;
+	gap: 8px;
+	align-items: flex-start;
+	font-size: 12.5px;
+	margin-bottom: 9px;
+	cursor: pointer;
+}
+
+.prevelstock-onay input {
+	margin-top: 2px;
+	flex: 0 0 auto;
+}
+
+.prevelstock-uyari {
+	display: none;
+	margin: 4px 0 10px;
+	padding: 8px 11px;
+	background: #fbeaea;
+	color: #8f1d1d;
+	border-radius: 5px;
+	font-size: 12.5px;
+}
+
+.prevelstock-uyari.gorunur {
+	display: block;
+}
+
+/* Submit button: layout only, like the main button */
+.prevelstock-gonder.prevelstock-gonder.prevelstock-gonder.prevelstock-gonder {
+	display: block;
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 44px;
+	margin: 6px 0 0;
+	float: none;
+	cursor: pointer;
+}
+
+.prevelstock-modal .prevelstock-gonder[disabled] {
+	opacity: .6;
+	cursor: default;
+}
+
+/* Form box corners follow the corner choice */
+.prevelstock-modal.prevelstock-kose-kare,
+.prevelstock-modal.prevelstock-kose-kare .prevelstock-kanal,
+.prevelstock-modal.prevelstock-kose-kare .prevelstock-basarili,
+.prevelstock-modal.prevelstock-kose-kare .prevelstock-alan input,
+.prevelstock-modal.prevelstock-kose-kare .prevelstock-alan select {
+	border-radius: 0;
+}
+
+.prevelstock-modal.prevelstock-kose-yuvarlak {
+	border-radius: 18px;
+}
+
+.prevelstock-modal.prevelstock-kose-yuvarlak .prevelstock-alan input,
+.prevelstock-modal.prevelstock-kose-yuvarlak .prevelstock-alan select {
+	border-radius: 22px;
+	padding-left: 16px;
+	padding-right: 16px;
+}
+
+/* Inline layout: the same box on the product page instead of a dialog */
+.prevelstock-modal.prevelstock-satir {
+	max-width: none;
+	margin: 12px 0 18px;
+	padding: 20px;
+	border: 1px solid rgba(0, 0, 0, .14);
+	box-shadow: none;
+}
+
+.prevelstock-modal.prevelstock-satir .prevelstock-kapat {
+	display: none;
+}
+
+.prevelstock-basarili {
+	background: rgba(0, 0, 0, .05);
+	border-radius: 6px;
+	padding: 16px;
+	font-size: 14px;
+	text-align: center;
+}
+
+/* My Account table */
+.prevelstock-takipler td,
+.prevelstock-takipler th {
+	vertical-align: middle;
+}
+
+.prevelstock-rozet {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 9px;
+	border-radius: 20px;
+	white-space: nowrap;
+	background: #f4f4f5;
+	color: #3a3a40;
+}
+
+.prevelstock-rozet.gonderildi,
+.prevelstock-rozet.donustu {
+	background: #e8f3ec;
+	color: #1f5e37;
+}
+
+.prevelstock-rozet.hata {
+	background: #fbeaea;
+	color: #8f1d1d;
+}
+
+.prevelstock-stokta {
+	color: #1f5e37;
+}
+
+/* Settings preview page (assets/js/onizleme.js) */
+.prevelstock-onizleme .prevelstock-onizleme-alan {
+	max-width: 420px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+.prevelstock-onizleme .prevelstock-onizleme-kutu .prevelstock-modal {
+	margin-top: 22px;
+}
+
+.prevelstock-onizleme .prevelstock-onizleme-kutu .prevelstock-modal:not(.prevelstock-satir) .prevelstock-kapat {
+	pointer-events: none;
+}
+
+.prevelstock-onizleme.prevelstock-onizleme-satir .prevelstock-btn.prevelstock-btn.prevelstock-btn.prevelstock-btn,
+.prevelstock-onizleme.prevelstock-onizleme-satir .prevelstock-not {
+	display: none;
+}
+
+/* Right-to-left */
+.rtl .prevelstock-modal .prevelstock-kapat {
+	right: auto;
+	left: 8px;
+}
+
+.rtl .prevelstock-serit {
+	border-left: 0;
+	border-right: 3px solid currentColor;
+}
+
+.rtl .prevelstock-serit a {
+	margin-left: 0;
+	margin-right: 6px;
+}

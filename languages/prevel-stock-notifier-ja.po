@@ -1,0 +1,1031 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Prevel Stock Notifier for WooCommerce 2.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-stock-notifier\n"
+"POT-Creation-Date: 2026-12-19T06:54:28+00:00\n"
+"PO-Revision-Date: 2026-12-13 00:00+0300\n"
+"Last-Translator: Prevel\n"
+"Language-Team: Prevel\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: prevel-stock-notifier\n"
+
+#. Plugin Name of the plugin
+#: prevel-stock-notifier.php:5
+msgid "Prevel Stock Notifier for WooCommerce"
+msgstr "Prevel Stock Notifier for WooCommerce"
+
+#. Plugin URI of the plugin
+#: prevel-stock-notifier.php:7
+msgid "https://getprevel.com/plugins/prevel-stock-notifier/"
+msgstr "https://getprevel.com/plugins/prevel-stock-notifier/"
+
+#. Description of the plugin
+#: prevel-stock-notifier.php:9
+msgid "Back-in-stock email alerts for out-of-stock products and variations. Stock-aware waves, double opt-in and queued sending that never slows the store down."
+msgstr "在庫切れの商品やバリエーションの再入荷をメールでお知らせします。在庫に応じたウェーブ送信、ダブルオプトイン、キューによる送信で、ストアの動作を遅くしません。"
+
+#. Author of the plugin
+#: prevel-stock-notifier.php:23
+msgid "Prevel"
+msgstr "Prevel"
+
+#. Author URI of the plugin
+#: prevel-stock-notifier.php:25
+msgid "https://getprevel.com/"
+msgstr "https://getprevel.com/"
+
+#: includes/admin/class-prevelstock-admin.php:40 includes/admin/class-prevelstock-admin.php:41 includes/admin/class-prevelstock-admin.php:192 includes/admin/class-prevelstock-admin.php:946
+msgid "Stock Notifier"
+msgstr "Stock Notifier"
+
+#. translators: %s: contrast ratio, for example 2.9
+#: includes/admin/class-prevelstock-admin.php:71
+msgid "These two colours are hard to read together (contrast %s:1; at least 4.5:1 is recommended)."
+msgstr "この 2 色の組み合わせは読みにくくなっています (コントラスト %s:1、4.5:1 以上を推奨)。"
+
+#: includes/admin/class-prevelstock-admin.php:86 includes/admin/class-prevelstock-admin.php:128
+msgid "Settings"
+msgstr "設定"
+
+#: includes/admin/class-prevelstock-admin.php:126
+msgid "Requests"
+msgstr "リクエスト"
+
+#: includes/admin/class-prevelstock-admin.php:127
+msgid "Report"
+msgstr "レポート"
+
+#: includes/admin/class-prevelstock-admin.php:139
+msgid "Log"
+msgstr "ログ"
+
+#: includes/admin/class-prevelstock-admin.php:152 includes/class-prevelstock-privacy.php:155
+msgid "Unconfirmed"
+msgstr "未確認"
+
+#: includes/admin/class-prevelstock-admin.php:153 includes/admin/class-prevelstock-admin.php:303 includes/admin/class-prevelstock-report-table.php:44 includes/class-prevelstock-account.php:151 includes/class-prevelstock-privacy.php:156
+msgid "Waiting"
+msgstr "待機中"
+
+#: includes/admin/class-prevelstock-admin.php:154 includes/class-prevelstock-privacy.php:157
+msgid "Queued"
+msgstr "送信待ち"
+
+#: includes/admin/class-prevelstock-admin.php:155 includes/admin/class-prevelstock-admin.php:304 includes/admin/class-prevelstock-report-table.php:45 includes/class-prevelstock-account.php:153 includes/class-prevelstock-privacy.php:158
+msgid "Notified"
+msgstr "通知済み"
+
+#: includes/admin/class-prevelstock-admin.php:156 includes/admin/class-prevelstock-admin.php:305 includes/admin/class-prevelstock-report-table.php:46 includes/class-prevelstock-privacy.php:159
+msgid "Ordered"
+msgstr "注文済み"
+
+#: includes/admin/class-prevelstock-admin.php:157 includes/class-prevelstock-privacy.php:160
+msgid "Error"
+msgstr "エラー"
+
+#: includes/admin/class-prevelstock-admin.php:158 includes/class-prevelstock-privacy.php:161
+msgid "Cancelled"
+msgstr "キャンセル済み"
+
+#: includes/admin/class-prevelstock-admin.php:183
+msgid "You do not have permission to view this page."
+msgstr "このページを表示する権限がありません。"
+
+#: includes/admin/class-prevelstock-admin.php:201
+msgid "Help"
+msgstr "ヘルプ"
+
+#: includes/admin/class-prevelstock-admin.php:202
+msgid "Documentation"
+msgstr "ドキュメント"
+
+#: includes/admin/class-prevelstock-admin.php:203
+msgid "Support"
+msgstr "サポート"
+
+#: includes/admin/class-prevelstock-admin.php:207
+msgid "Sections"
+msgstr "セクション"
+
+#: includes/admin/class-prevelstock-admin.php:257
+msgid "Search"
+msgstr "検索"
+
+#: includes/admin/class-prevelstock-admin.php:306
+msgid "All requests"
+msgstr "すべてのリクエスト"
+
+#: includes/admin/class-prevelstock-admin.php:331
+msgid "By product and variation"
+msgstr "商品・バリエーション別"
+
+#: includes/admin/class-prevelstock-admin.php:332
+msgid "The waiting column shows how much of which product and size to reorder."
+msgstr "「待機中」の列は、どの商品のどのサイズをいくつ再発注すべきかを示します。"
+
+#: includes/admin/class-prevelstock-admin.php:345
+msgid "Search product"
+msgstr "商品を検索"
+
+#: includes/admin/class-prevelstock-admin.php:373
+msgid "System"
+msgstr "システム"
+
+#: includes/admin/class-prevelstock-admin.php:398
+msgid "Latest 200 entries"
+msgstr "最新200件"
+
+#: includes/admin/class-prevelstock-admin.php:404
+msgid "Nothing logged yet"
+msgstr "まだ記録がありません"
+
+#: includes/admin/class-prevelstock-admin.php:405
+msgid "Every sent notification and every error appears here."
+msgstr "送信した通知とすべてのエラーがここに表示されます。"
+
+#: includes/admin/class-prevelstock-admin.php:412 includes/class-prevelstock-account.php:163
+msgid "Date"
+msgstr "日付"
+
+#: includes/admin/class-prevelstock-admin.php:413
+msgid "Channel"
+msgstr "チャンネル"
+
+#: includes/admin/class-prevelstock-admin.php:414
+msgid "Recipient"
+msgstr "宛先"
+
+#: includes/admin/class-prevelstock-admin.php:415
+msgid "Result"
+msgstr "結果"
+
+#: includes/admin/class-prevelstock-admin.php:416
+msgid "Message"
+msgstr "メッセージ"
+
+#: includes/admin/class-prevelstock-admin.php:427
+msgid "OK"
+msgstr "OK"
+
+#: includes/admin/class-prevelstock-admin.php:429 includes/class-prevelstock-account.php:155
+msgid "Failed"
+msgstr "失敗"
+
+#: includes/admin/class-prevelstock-admin.php:464
+msgid "General"
+msgstr "一般"
+
+#: includes/admin/class-prevelstock-admin.php:467 includes/class-prevelstock-privacy.php:48 includes/class-prevelstock-privacy.php:61 includes/class-prevelstock-privacy.php:106
+msgid "Stock alerts"
+msgstr "在庫アラート"
+
+#: includes/admin/class-prevelstock-admin.php:467
+msgid "Show the button and accept new alerts."
+msgstr "ボタンを表示し、新しいアラートを受け付けます。"
+
+#: includes/admin/class-prevelstock-admin.php:468
+msgid "Automatic sending"
+msgstr "自動送信"
+
+#: includes/admin/class-prevelstock-admin.php:468
+msgid "Notify customers as soon as the product is back in stock. When off, alerts wait and you send them from the Requests tab."
+msgstr "商品が再入荷したらすぐにお客様へ通知します。オフの場合、アラートは待機状態になり、「リクエスト」タブから送信できます。"
+
+#: includes/admin/class-prevelstock-admin.php:469
+msgid "Wave multiplier"
+msgstr "ウェーブ倍率"
+
+#: includes/admin/class-prevelstock-admin.php:469
+msgid "When fewer items come back than people are waiting, stock × this number of people are notified first. With enough stock everyone is notified at once."
+msgstr "待っている人数より再入荷数が少ない場合、在庫 × この数の人数に先に通知します。在庫が十分にあれば全員に一度に通知します。"
+
+#: includes/admin/class-prevelstock-admin.php:470
+msgid "Hours between waves"
+msgstr "ウェーブの間隔 (時間)"
+
+#: includes/admin/class-prevelstock-admin.php:471
+msgid "Notifications per alert"
+msgstr "アラートごとの通知回数"
+
+#: includes/admin/class-prevelstock-admin.php:471
+msgid "A customer who did not buy is notified again at the next restock, up to this many times. 0 means no limit."
+msgstr "購入しなかったお客様には、次の再入荷時に再度通知します。回数の上限はここで指定します。0は無制限です。"
+
+#: includes/admin/class-prevelstock-admin.php:472
+msgid "Messages per person"
+msgstr "1人あたりのメッセージ数"
+
+#: includes/admin/class-prevelstock-admin.php:473
+msgid "Within (hours)"
+msgstr "期間 (時間)"
+
+#: includes/admin/class-prevelstock-admin.php:473
+msgid "Many messages to the same person in a short time annoy customers and lead to spam reports."
+msgstr "同じ人に短時間で多数のメッセージを送ると、顧客の迷惑になり、スパムとして報告される原因になります。"
+
+#: includes/admin/class-prevelstock-admin.php:474
+msgid "Emails per minute"
+msgstr "1分あたりのメール数"
+
+#: includes/admin/class-prevelstock-admin.php:481 includes/admin/class-prevelstock-list-table.php:48 includes/class-prevelstock-frontend.php:526 includes/class-prevelstock-privacy.php:114 includes/class-prevelstock-queue.php:547
+msgid "Email"
+msgstr "メール"
+
+#: includes/admin/class-prevelstock-admin.php:482
+msgid "Leave a text empty to use the default, which is translated into the visitor's language."
+msgstr "テキストを空欄にすると、訪問者の言語に翻訳された初期値が使われます。"
+
+#: includes/admin/class-prevelstock-admin.php:484
+msgid "Email notifications"
+msgstr "メール通知"
+
+#: includes/admin/class-prevelstock-admin.php:485
+msgid "Double opt-in"
+msgstr "ダブルオプトイン"
+
+#: includes/admin/class-prevelstock-admin.php:485
+msgid "Send a confirmation email first; the alert starts only after the customer clicks the link. Signed-in customers using their own account email are not asked."
+msgstr "最初に確認メールを送信し、お客様がリンクをクリックしてからアラートを開始します。自分のアカウントのメールアドレスを使用しているログイン中のお客様には確認を求めません。"
+
+#: includes/admin/class-prevelstock-admin.php:486
+msgid "Subject"
+msgstr "件名"
+
+#: includes/admin/class-prevelstock-admin.php:487
+msgid "Heading"
+msgstr "見出し"
+
+#: includes/admin/class-prevelstock-admin.php:488
+msgid "Body"
+msgstr "本文"
+
+#: includes/admin/class-prevelstock-admin.php:488
+msgid "Placeholders: {product_card} (image, name, price and button) {name} {product} {variation} {price} {product_url} {button} {unsubscribe} {store}"
+msgstr "プレースホルダー: {product_card} (画像、名前、価格、ボタン) {name} {product} {variation} {price} {product_url} {button} {unsubscribe} {store}"
+
+#: includes/admin/class-prevelstock-admin.php:489 includes/admin/class-prevelstock-admin.php:536
+msgid "Button label"
+msgstr "ボタンのラベル"
+
+#: includes/admin/class-prevelstock-admin.php:490
+msgid "From name"
+msgstr "送信者名"
+
+#: includes/admin/class-prevelstock-admin.php:490
+msgid "Empty: the WooCommerce email sender name."
+msgstr "空欄の場合: WooCommerce のメール送信者名。"
+
+#: includes/admin/class-prevelstock-admin.php:491
+msgid "From address"
+msgstr "送信元アドレス"
+
+#: includes/admin/class-prevelstock-admin.php:491
+msgid "Empty: the WooCommerce email sender address."
+msgstr "空欄の場合: WooCommerce のメール送信元アドレス。"
+
+#: includes/admin/class-prevelstock-admin.php:492
+msgid "Accent colour"
+msgstr "アクセントカラー"
+
+#: includes/admin/class-prevelstock-admin.php:492
+msgid "Empty: the WooCommerce email base colour."
+msgstr "空欄の場合: WooCommerce のメールの基本色。"
+
+#: includes/admin/class-prevelstock-admin.php:493
+msgid "Logo width (px)"
+msgstr "ロゴの幅 (px)"
+
+#: includes/admin/class-prevelstock-admin.php:498
+msgid "Separate SMTP account"
+msgstr "別の SMTP アカウント"
+
+#: includes/admin/class-prevelstock-admin.php:499
+msgid "Optional. Many mail providers limit daily sending; when stock alerts use up that limit, order emails fail. A separate account keeps them apart."
+msgstr "任意です。多くのメールプロバイダーには1日の送信上限があり、在庫アラートでその上限に達すると注文メールが送信できなくなります。別のアカウントを使うと両者を分けられます。"
+
+#: includes/admin/class-prevelstock-admin.php:501
+msgid "Use this SMTP account"
+msgstr "この SMTP アカウントを使用"
+
+#: includes/admin/class-prevelstock-admin.php:502
+msgid "Host"
+msgstr "ホスト"
+
+#: includes/admin/class-prevelstock-admin.php:503
+msgid "Port"
+msgstr "ポート"
+
+#: includes/admin/class-prevelstock-admin.php:504
+msgid "Encryption (tls or ssl)"
+msgstr "暗号化 (tls または ssl)"
+
+#: includes/admin/class-prevelstock-admin.php:505
+msgid "Username"
+msgstr "ユーザー名"
+
+#: includes/admin/class-prevelstock-admin.php:506
+msgid "Password"
+msgstr "パスワード"
+
+#: includes/admin/class-prevelstock-admin.php:507
+msgid "Warn above (emails per day)"
+msgstr "警告のしきい値 (1日あたりのメール数)"
+
+#: includes/admin/class-prevelstock-admin.php:507
+msgid "Without a separate account, a warning appears once this many alerts were sent in 24 hours. 0 turns it off."
+msgstr "別のアカウントを使っていない場合、24時間にこの件数のアラートを送信すると警告が表示されます。0でオフになります。"
+
+#: includes/admin/class-prevelstock-admin.php:519
+msgid "Storefront"
+msgstr "ストアフロント"
+
+#: includes/admin/class-prevelstock-admin.php:520
+msgid "With nothing chosen the button and the form follow your theme. Changes show in the preview at once and on the store after saving."
+msgstr "何も選ばない場合、ボタンとフォームはテーマに合わせて表示されます。変更はプレビューにすぐ反映され、ストアには保存後に反映されます。"
+
+#: includes/admin/class-prevelstock-admin.php:529
+msgid "Form layout"
+msgstr "フォームのレイアウト"
+
+#: includes/admin/class-prevelstock-admin.php:532
+msgid "Dialog: opens when the button is clicked"
+msgstr "ダイアログ: ボタンをクリックすると開く"
+
+#: includes/admin/class-prevelstock-admin.php:533
+msgid "Inline: the form is shown on the product page"
+msgstr "ページ内: 商品ページにフォームを表示"
+
+#: includes/admin/class-prevelstock-admin.php:537
+msgid "Text under the button"
+msgstr "ボタン下のテキスト"
+
+#: includes/admin/class-prevelstock-admin.php:537
+msgid "Empty: the default text."
+msgstr "空欄: 初期設定のテキスト。"
+
+#: includes/admin/class-prevelstock-admin.php:538
+msgid "Show the text under the button"
+msgstr "ボタン下のテキストを表示"
+
+#: includes/admin/class-prevelstock-admin.php:539
+msgid "Form title"
+msgstr "フォームのタイトル"
+
+#: includes/admin/class-prevelstock-admin.php:540
+msgid "Submit button label"
+msgstr "送信ボタンのラベル"
+
+#: includes/admin/class-prevelstock-admin.php:541
+msgid "Bell icon on the button"
+msgstr "ボタンのベルアイコン"
+
+#: includes/admin/class-prevelstock-admin.php:542
+msgid "Button colour"
+msgstr "ボタンの色"
+
+#: includes/admin/class-prevelstock-admin.php:542
+msgid "Empty: your theme's button."
+msgstr "空欄: テーマのボタン。"
+
+#: includes/admin/class-prevelstock-admin.php:543
+msgid "Button text colour"
+msgstr "ボタンの文字色"
+
+#: includes/admin/class-prevelstock-admin.php:543
+msgid "Empty: black or white, whichever reads better."
+msgstr "空欄: 黒と白のうち読みやすいほう。"
+
+#: includes/admin/class-prevelstock-admin.php:544
+msgid "Button colour on hover"
+msgstr "ホバー時のボタンの色"
+
+#: includes/admin/class-prevelstock-admin.php:544
+msgid "Empty: a little darker than the button colour."
+msgstr "空欄: ボタンの色より少し濃い色。"
+
+#: includes/admin/class-prevelstock-admin.php:550
+msgid "Corners"
+msgstr "角"
+
+#: includes/admin/class-prevelstock-admin.php:553 includes/admin/class-prevelstock-admin.php:564
+msgid "From the theme"
+msgstr "テーマに合わせる"
+
+#: includes/admin/class-prevelstock-admin.php:554
+msgid "Square"
+msgstr "角型"
+
+#: includes/admin/class-prevelstock-admin.php:555
+msgid "Slightly rounded"
+msgstr "やや丸い"
+
+#: includes/admin/class-prevelstock-admin.php:556
+msgid "Rounded"
+msgstr "丸い"
+
+#: includes/admin/class-prevelstock-admin.php:561
+msgid "Button size"
+msgstr "ボタンのサイズ"
+
+#: includes/admin/class-prevelstock-admin.php:565
+msgid "Small"
+msgstr "小"
+
+#: includes/admin/class-prevelstock-admin.php:566
+msgid "Medium"
+msgstr "中"
+
+#: includes/admin/class-prevelstock-admin.php:567
+msgid "Large"
+msgstr "大"
+
+#: includes/admin/class-prevelstock-admin.php:569
+msgid "Every size keeps a touch area of at least 44 px."
+msgstr "どのサイズでもタップエリアは 44 px 以上です。"
+
+#: includes/admin/class-prevelstock-admin.php:571
+msgid "Full width button"
+msgstr "幅いっぱいのボタン"
+
+#: includes/admin/class-prevelstock-admin.php:572
+msgid "Custom CSS class"
+msgstr "カスタム CSS クラス"
+
+#: includes/admin/class-prevelstock-admin.php:572
+msgid "Added to the button and the form, so your theme's CSS can style them."
+msgstr "ボタンとフォームに追加されるので、テーマの CSS でスタイルを付けられます。"
+
+#: includes/admin/class-prevelstock-admin.php:573
+msgid "Bell on out-of-stock swatches"
+msgstr "在庫切れスウォッチのベル"
+
+#: includes/admin/class-prevelstock-admin.php:573
+msgid "For Flatsome variation swatches; has no effect with other themes."
+msgstr "Flatsome のバリエーションスウォッチ用です。他のテーマでは効果がありません。"
+
+#: includes/admin/class-prevelstock-admin.php:577 includes/admin/class-prevelstock-admin.php:578
+msgid "Preview"
+msgstr "プレビュー"
+
+#: includes/admin/class-prevelstock-admin.php:579
+msgid "Drawn with your theme's styles; a page builder or custom CSS on product pages can still change it there."
+msgstr "テーマのスタイルで表示しています。商品ページのページビルダーやカスタム CSS によって、実際の表示が変わる場合があります。"
+
+#: includes/admin/class-prevelstock-admin.php:587
+msgid "Consent and tracking"
+msgstr "同意とトラッキング"
+
+#: includes/admin/class-prevelstock-admin.php:590
+msgid "Consent text"
+msgstr "同意文"
+
+#: includes/admin/class-prevelstock-admin.php:590
+msgid "A link to your privacy policy is allowed."
+msgstr "プライバシーポリシーへのリンクを入れることもできます。"
+
+#: includes/admin/class-prevelstock-admin.php:591
+msgid "Consent text version"
+msgstr "同意文のバージョン"
+
+#: includes/admin/class-prevelstock-admin.php:591
+msgid "Increase it when you change the text; every alert stores the version it was given for."
+msgstr "文面を変更したときは数字を上げてください。各アラートには、同意時のバージョンが保存されます。"
+
+#: includes/admin/class-prevelstock-admin.php:592
+msgid "UTM parameters on links"
+msgstr "リンクの UTM パラメーター"
+
+#: includes/admin/class-prevelstock-admin.php:592
+msgid "Visits from notifications appear as their own source in analytics."
+msgstr "通知からの訪問が、アクセス解析で独立した参照元として表示されます。"
+
+#: includes/admin/class-prevelstock-admin.php:593
+msgid "Delete data on uninstall"
+msgstr "アンインストール時にデータを削除"
+
+#: includes/admin/class-prevelstock-admin.php:593
+msgid "Remove all alerts, logs and settings when the plugin is deleted."
+msgstr "プラグインを削除すると、すべてのアラート、ログ、設定を削除します。"
+
+#: includes/admin/class-prevelstock-admin.php:605
+msgid "Save settings"
+msgstr "設定を保存"
+
+#: includes/admin/class-prevelstock-admin.php:762
+msgid "On"
+msgstr "オン"
+
+#: includes/admin/class-prevelstock-admin.php:763
+msgid "Off"
+msgstr "オフ"
+
+#: includes/admin/class-prevelstock-admin.php:841
+msgid "Set in wp-config.php"
+msgstr "wp-config.php で設定済み"
+
+#: includes/admin/class-prevelstock-admin.php:842
+msgid "The value comes from a wp-config.php constant; it cannot be changed here and is never written to the database."
+msgstr "この値は wp-config.php の定数から取得されます。ここでは変更できず、データベースにも書き込まれません。"
+
+#: includes/admin/class-prevelstock-admin.php:857
+msgid "Saved. Type a new value to change it."
+msgstr "保存しました。変更するには新しい値を入力してください。"
+
+#: includes/admin/class-prevelstock-admin.php:945
+msgid "You are not allowed to change these settings. Ask a store manager or administrator."
+msgstr "この設定を変更する権限がありません。ショップ運営者または管理者に依頼してください。"
+
+#: includes/admin/class-prevelstock-admin.php:1156
+msgid "Update Prevel Stock Notifier Pro to 1.1.0 or newer to send WhatsApp notifications again. Your WhatsApp settings and alerts are kept."
+msgstr "WhatsApp 通知を再び送信するには、Prevel Stock Notifier Pro を 1.1.0 以降に更新してください。WhatsApp の設定と通知リクエストは保持されています。"
+
+#: includes/admin/class-prevelstock-admin.php:1166
+msgid "WhatsApp notifications are now part of Prevel Stock Notifier Pro. Your WhatsApp settings and alerts are kept."
+msgstr "WhatsApp 通知は Prevel Stock Notifier Pro の機能になりました。WhatsApp の設定と通知リクエストは保持されています。"
+
+#: includes/admin/class-prevelstock-admin.php:1168
+msgid "Dismiss"
+msgstr "閉じる"
+
+#: includes/admin/class-prevelstock-admin.php:1202 includes/class-prevelstock-account.php:219
+msgid "This page has expired. Reload and try again."
+msgstr "このページの有効期限が切れました。再読み込みしてもう一度お試しください。"
+
+#: includes/admin/class-prevelstock-admin.php:1204
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#. translators: %d: number of alerts
+#: includes/admin/class-prevelstock-admin.php:1217
+msgid "%d alert queued for sending. Delivery takes about a minute."
+msgid_plural "%d alerts queued for sending. Delivery takes about a minute."
+msgstr[0] "%d件のアラートを送信待ちにしました。配信には約1分かかります。"
+
+#. translators: %d: number of alerts
+#: includes/admin/class-prevelstock-admin.php:1220
+msgid "%d alert updated."
+msgid_plural "%d alerts updated."
+msgstr[0] "%d件のアラートを更新しました。"
+
+#. translators: %d: number of skipped alerts
+#: includes/admin/class-prevelstock-admin.php:1227
+msgid "%d skipped: no address on the chosen channel."
+msgid_plural "%d skipped: no address on the chosen channel."
+msgstr[0] "%d件をスキップしました: 選択したチャンネルにアドレスがありません。"
+
+#: includes/admin/class-prevelstock-admin.php:1237
+msgid "Action Scheduler is not available, so no notifications can be sent. It ships with WooCommerce; check that WooCommerce is active."
+msgstr "Action Scheduler が利用できないため、通知を送信できません。Action Scheduler は WooCommerce に含まれています。WooCommerce が有効になっているか確認してください。"
+
+#. translators: %d: emails sent in the last 24 hours
+#: includes/admin/class-prevelstock-admin.php:1268
+msgid "%d alert emails were sent in the last 24 hours through the store's own mail account, which order emails also use. A separate SMTP account in Settings keeps order emails safe on busy days."
+msgstr "過去24時間に、ストア自身のメールアカウントから %d件のアラートメールを送信しました。このアカウントは注文メールにも使われます。設定で別の SMTP アカウントを使うと、混雑する日でも注文メールを守れます。"
+
+#: includes/admin/class-prevelstock-list-table.php:46 includes/admin/class-prevelstock-report-table.php:42 includes/class-prevelstock-account.php:161 includes/class-prevelstock-link.php:91 includes/class-prevelstock-privacy.php:110
+msgid "Product"
+msgstr "商品"
+
+#: includes/admin/class-prevelstock-list-table.php:47 includes/admin/class-prevelstock-report-table.php:43 includes/class-prevelstock-account.php:162
+msgid "Variation"
+msgstr "バリエーション"
+
+#: includes/admin/class-prevelstock-list-table.php:49 includes/class-prevelstock-privacy.php:118
+msgid "Phone"
+msgstr "電話"
+
+#: includes/admin/class-prevelstock-list-table.php:50
+msgid "Score"
+msgstr "スコア"
+
+#: includes/admin/class-prevelstock-list-table.php:51 includes/class-prevelstock-privacy.php:126
+msgid "Created"
+msgstr "作成日"
+
+#: includes/admin/class-prevelstock-list-table.php:52 includes/class-prevelstock-account.php:164 includes/class-prevelstock-privacy.php:122
+msgid "Status"
+msgstr "ステータス"
+
+#: includes/admin/class-prevelstock-list-table.php:106
+msgid "Send now by email"
+msgstr "今すぐメールで送信"
+
+#: includes/admin/class-prevelstock-list-table.php:116
+msgid "Move back to waiting"
+msgstr "待機中に戻す"
+
+#: includes/admin/class-prevelstock-list-table.php:117
+msgid "Cancel alert"
+msgstr "アラートをキャンセル"
+
+#: includes/admin/class-prevelstock-list-table.php:118
+msgid "Delete permanently"
+msgstr "完全に削除"
+
+#: includes/admin/class-prevelstock-list-table.php:140 includes/admin/class-prevelstock-report-table.php:89
+msgid "All"
+msgstr "すべて"
+
+#. translators: %d: product ID
+#: includes/admin/class-prevelstock-list-table.php:249
+msgid "(deleted product #%d)"
+msgstr "(削除された商品 #%d)"
+
+#: includes/admin/class-prevelstock-list-table.php:258
+msgid "in stock"
+msgstr "在庫あり"
+
+#: includes/admin/class-prevelstock-list-table.php:259
+msgid "out of stock"
+msgstr "在庫切れ"
+
+#: includes/admin/class-prevelstock-list-table.php:271
+msgid "Visitors cannot open this page; no notification is sent."
+msgstr "訪問者はこのページを開けないため、通知は送信されません。"
+
+#: includes/admin/class-prevelstock-list-table.php:272 includes/admin/class-prevelstock-report-table.php:281
+msgid "not published"
+msgstr "未公開"
+
+#: includes/admin/class-prevelstock-list-table.php:278 includes/admin/class-prevelstock-report-table.php:275
+msgid "Edit product"
+msgstr "商品を編集"
+
+#: includes/admin/class-prevelstock-list-table.php:304 includes/admin/class-prevelstock-report-table.php:304
+msgid "whole product"
+msgstr "商品全体"
+
+#: includes/admin/class-prevelstock-list-table.php:341
+msgid "no consent"
+msgstr "同意なし"
+
+#: includes/admin/class-prevelstock-list-table.php:362
+msgid "email"
+msgstr "メール"
+
+#: includes/admin/class-prevelstock-list-table.php:390
+msgid "clicked"
+msgstr "クリック済み"
+
+#: includes/admin/class-prevelstock-list-table.php:429
+msgid "No email address"
+msgstr "メールアドレスなし"
+
+#: includes/admin/class-prevelstock-list-table.php:446
+msgid "No alerts yet."
+msgstr "アラートはまだありません。"
+
+#: includes/admin/class-prevelstock-report-table.php:47
+msgid "Stock"
+msgstr "在庫"
+
+#: includes/admin/class-prevelstock-report-table.php:90 includes/class-prevelstock-frontend.php:176
+msgid "Out of stock"
+msgstr "在庫切れ"
+
+#: includes/admin/class-prevelstock-report-table.php:91
+msgid "In stock"
+msgstr "在庫あり"
+
+#: includes/admin/class-prevelstock-report-table.php:270
+msgid "View requests"
+msgstr "リクエストを表示"
+
+#: includes/admin/class-prevelstock-report-table.php:326
+msgid "yes"
+msgstr "はい"
+
+#: includes/admin/class-prevelstock-report-table.php:356
+msgid "No data yet."
+msgstr "まだデータがありません。"
+
+#: includes/class-prevelstock-account.php:24
+msgctxt "My Account endpoint slug"
+msgid "stock-alerts"
+msgstr "stock-alerts"
+
+#: includes/class-prevelstock-account.php:124 includes/class-prevelstock-account.php:131
+msgid "My Stock Alerts"
+msgstr "マイ在庫アラート"
+
+#: includes/class-prevelstock-account.php:145
+msgid "You are not following any products yet. Use the back-in-stock button on any out-of-stock product."
+msgstr "フォローしている商品はまだありません。在庫切れの商品にある再入荷通知ボタンをご利用ください。"
+
+#: includes/class-prevelstock-account.php:150
+msgid "Waiting for email confirmation"
+msgstr "メール確認待ち"
+
+#: includes/class-prevelstock-account.php:152
+msgid "Sending"
+msgstr "送信中"
+
+#: includes/class-prevelstock-account.php:154
+msgid "Purchased"
+msgstr "購入済み"
+
+#: includes/class-prevelstock-account.php:182
+msgid "in stock now"
+msgstr "現在在庫あり"
+
+#: includes/class-prevelstock-account.php:194 includes/class-prevelstock-frontend.php:756
+msgid "Stop following"
+msgstr "フォローをやめる"
+
+#: includes/class-prevelstock-account.php:240
+msgid "You have stopped following this product."
+msgstr "この商品のフォローをやめました。"
+
+#: includes/class-prevelstock-email.php:97 includes/class-prevelstock-subscription.php:67
+msgid "Product not found."
+msgstr "商品が見つかりません。"
+
+#: includes/class-prevelstock-email.php:154
+msgid "wp_mail returned failure."
+msgstr "wp_mail が失敗を返しました。"
+
+#. translators: %s: product name
+#: includes/class-prevelstock-email.php:197
+msgid "Please confirm your stock alert for %s"
+msgstr "%s の在庫アラートを確認してください"
+
+#: includes/class-prevelstock-email.php:198
+msgid "Confirm your alert"
+msgstr "アラートを確認する"
+
+#. translators: %s: product name
+#: includes/class-prevelstock-email.php:201
+msgid "You asked to be notified when %s is back in stock. Please confirm your email address so we can send you the alert."
+msgstr "%s の再入荷通知をご希望いただきました。アラートをお送りするため、メールアドレスを確認してください。"
+
+#: includes/class-prevelstock-email.php:208
+msgid "Confirm my alert"
+msgstr "アラートを確認する"
+
+#: includes/class-prevelstock-email.php:210
+msgid "If you did not ask for this, ignore this email; no alert will be sent."
+msgstr "心当たりがない場合は、このメールを無視してください。アラートは送信されません。"
+
+#: includes/class-prevelstock-email.php:236
+msgid "Confirmation email sent."
+msgstr "確認メールを送信しました。"
+
+#: includes/class-prevelstock-email.php:236
+msgid "Confirmation email could not be sent."
+msgstr "確認メールを送信できませんでした。"
+
+#. translators: Link text that replaces {unsubscribe} in the email body: "You can stop these alerts {unsubscribe}."
+#: includes/class-prevelstock-email.php:263
+msgid "here"
+msgstr "こちら"
+
+#. translators: Stands in for {name} in the email greeting "Hi {name}," when the customer's name is unknown, as in "Hi there,". Use a polite generic form of address (for example "valued customer"), not a word meaning "in that place".
+#: includes/class-prevelstock-email.php:274
+msgid "there"
+msgstr "お客"
+
+#: includes/class-prevelstock-frontend.php:137
+msgid "Sorry, you are not allowed to view this page."
+msgstr "このページを表示する権限がありません。"
+
+#: includes/class-prevelstock-frontend.php:279
+msgid "Saving…"
+msgstr "保存中…"
+
+#: includes/class-prevelstock-frontend.php:280 includes/class-prevelstock-subscription.php:57 includes/class-prevelstock-subscription.php:99
+msgid "Enter a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+#: includes/class-prevelstock-frontend.php:281
+msgid "Please tick the consent box to continue."
+msgstr "続行するには同意のチェックボックスをオンにしてください。"
+
+#: includes/class-prevelstock-frontend.php:282
+msgid "Something went wrong. Please try again."
+msgstr "問題が発生しました。もう一度お試しください。"
+
+#: includes/class-prevelstock-frontend.php:283
+msgid "Connection error. Please try again."
+msgstr "接続エラーです。もう一度お試しください。"
+
+#: includes/class-prevelstock-frontend.php:284
+msgid "Something went wrong. Please reload the page."
+msgstr "問題が発生しました。ページを再読み込みしてください。"
+
+#: includes/class-prevelstock-frontend.php:509
+msgid "Close"
+msgstr "閉じる"
+
+#: includes/class-prevelstock-frontend.php:601
+msgid "Your session has expired. Please try again."
+msgstr "セッションの有効期限が切れました。もう一度お試しください。"
+
+#: includes/class-prevelstock-frontend.php:608
+msgid "The notification system is currently disabled."
+msgstr "通知システムは現在無効化されています。"
+
+#: includes/class-prevelstock-frontend.php:634
+msgid "Almost done: we have sent you an email. Click the link in it to confirm your alert."
+msgstr "あと少しです。メールをお送りしました。メール内のリンクをクリックしてアラートを確認してください。"
+
+#: includes/class-prevelstock-frontend.php:636
+msgid "You are on the list. We will let you know as soon as it is back in stock."
+msgstr "登録しました。再入荷したらすぐにお知らせします。"
+
+#: includes/class-prevelstock-frontend.php:638
+msgid "You are already on the list. Your details have been updated."
+msgstr "すでに登録されています。内容を更新しました。"
+
+#: includes/class-prevelstock-frontend.php:682 includes/class-prevelstock-frontend.php:799 includes/class-prevelstock-frontend.php:826
+msgid "The link is invalid or this alert has already been cancelled."
+msgstr "リンクが無効か、このアラートはすでにキャンセルされています。"
+
+#: includes/class-prevelstock-frontend.php:683 includes/class-prevelstock-frontend.php:800
+msgid "Alert cancelled"
+msgstr "アラートをキャンセルしました"
+
+#: includes/class-prevelstock-frontend.php:694
+msgid "Yes, stop notifying me"
+msgstr "はい、通知を停止します"
+
+#: includes/class-prevelstock-frontend.php:698
+msgid "Do you want to stop receiving notifications for this product?"
+msgstr "この商品の通知の受信を停止しますか ?"
+
+#: includes/class-prevelstock-frontend.php:716
+msgid "Stop notifications"
+msgstr "通知を停止"
+
+#: includes/class-prevelstock-frontend.php:754
+msgid "You were following this product. It is back in stock."
+msgstr "この商品をフォローしていました。再入荷しました。"
+
+#: includes/class-prevelstock-frontend.php:798
+msgid "Done. You will no longer receive notifications for this product."
+msgstr "完了しました。この商品の通知は今後届きません。"
+
+#: includes/class-prevelstock-frontend.php:822
+msgid "Thank you, your alert is confirmed. We will let you know as soon as the product is back in stock."
+msgstr "ありがとうございます。アラートを確認しました。商品が再入荷したらすぐにお知らせします。"
+
+#: includes/class-prevelstock-frontend.php:824
+msgid "This alert is already confirmed."
+msgstr "このアラートはすでに確認済みです。"
+
+#: includes/class-prevelstock-frontend.php:833
+msgid "Back to the product"
+msgstr "商品に戻る"
+
+#: includes/class-prevelstock-frontend.php:839
+msgid "Stock alert"
+msgstr "在庫アラート"
+
+#. translators: %d: order number
+#: includes/class-prevelstock-orders.php:208
+msgid "Converted: order #%d"
+msgstr "変換済み: 注文 #%d"
+
+#. translators: %d: order number
+#: includes/class-prevelstock-orders.php:226
+msgid "Bought before being notified, alert closed: order #%d"
+msgstr "通知前に購入されたため、アラートを終了しました: 注文 #%d"
+
+#: includes/class-prevelstock-privacy.php:37
+msgid "When you ask to be notified about an out-of-stock product, we store the email address you enter, the product, the language of the page, and the time and IP address of your consent. We use them only to tell you when the product is back in stock, and keep them until you unsubscribe or ask us to delete them."
+msgstr "在庫切れ商品の通知をご希望いただくと、入力されたメールアドレス、商品、ページの言語、同意した日時と IP アドレスを保存します。これらは商品が再入荷したことをお知らせするためだけに使用し、配信停止または削除のご依頼があるまで保管します。"
+
+#: includes/class-prevelstock-privacy.php:130
+msgid "Sent"
+msgstr "送信済み"
+
+#: includes/class-prevelstock-privacy.php:134
+msgid "Consent IP"
+msgstr "同意時の IP"
+
+#: includes/class-prevelstock-queue.php:166 includes/class-prevelstock-queue.php:168 includes/class-prevelstock-queue.php:483 includes/class-prevelstock-queue.php:485
+msgid "The product has been deleted."
+msgstr "商品は削除されました。"
+
+#: includes/class-prevelstock-queue.php:205
+msgid "Product went out of stock again; the alert is active once more."
+msgstr "商品が再び在庫切れになったため、アラートが再び有効になりました。"
+
+#: includes/class-prevelstock-queue.php:493
+msgid "The product is not published, so no notification was sent."
+msgstr "商品が公開されていないため、通知は送信されませんでした。"
+
+#: includes/class-prevelstock-queue.php:500
+msgid "Out of stock again at send time; the alert is waiting again."
+msgstr "送信時に再び在庫切れだったため、アラートは再び待機中になりました。"
+
+#: includes/class-prevelstock-queue.php:506
+msgid "Per-person message limit reached; sending postponed."
+msgstr "1人あたりのメッセージ数の上限に達したため、送信を延期しました。"
+
+#: includes/class-prevelstock-queue.php:674
+msgid "Could not be delivered through any channel."
+msgstr "どのチャンネルでも配信できませんでした。"
+
+#: includes/class-prevelstock-requirements.php:56
+msgid "Prevel Stock Notifier for WooCommerce is paused until these are fixed:"
+msgstr "Prevel Stock Notifier for WooCommerce は、以下が解決されるまで一時停止しています:"
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: includes/class-prevelstock-requirements.php:77
+msgid "PHP %1$s or newer is required. This site runs PHP %2$s."
+msgstr "PHP %1$s 以降が必要です。このサイトでは PHP %2$s が動作しています。"
+
+#. translators: 1: required WordPress version, 2: current WordPress version.
+#: includes/class-prevelstock-requirements.php:80
+msgid "WordPress %1$s or newer is required. This site runs WordPress %2$s."
+msgstr "WordPress %1$s 以降が必要です。このサイトでは WordPress %2$s が動作しています。"
+
+#. translators: 1: required WooCommerce version, 2: current WooCommerce version.
+#: includes/class-prevelstock-requirements.php:83
+msgid "WooCommerce %1$s or newer is required. This site runs WooCommerce %2$s."
+msgstr "WooCommerce %1$s 以降が必要です。このサイトでは WooCommerce %2$s が動作しています。"
+
+#: includes/class-prevelstock-requirements.php:85
+msgid "WooCommerce must be installed and active."
+msgstr "WooCommerce をインストールして有効化する必要があります。"
+
+#. translators: {product} is replaced with the product name. Keep the braces.
+#: includes/class-prevelstock-settings.php:137
+msgid "Back in stock: {product}"
+msgstr "再入荷しました: {product}"
+
+#: includes/class-prevelstock-settings.php:138
+msgid "It is back in stock"
+msgstr "再入荷しました"
+
+#. translators: Email body. Keep the placeholders in braces exactly as they are.
+#: includes/class-prevelstock-settings.php:140
+msgid ""
+"Hi {name},\n"
+"\n"
+"The product you asked about is back in stock.\n"
+"\n"
+"{product_card}\n"
+"\n"
+"<span class=\"prevelstock-small\">Stock may be limited. Not interested any more? You can stop these alerts {unsubscribe}.</span>"
+msgstr ""
+"{name} 様\n"
+"\n"
+"お問い合わせいただいた商品が再入荷しました。\n"
+"\n"
+"{product_card}\n"
+"\n"
+"<span class=\"prevelstock-small\">在庫は限られている場合があります。通知が不要になった場合は、{unsubscribe}から配信を停止できます。</span>"
+
+#: includes/class-prevelstock-settings.php:141
+msgid "View product"
+msgstr "商品を表示"
+
+#: includes/class-prevelstock-settings.php:142
+msgid "I agree to be notified by email when this product is back in stock, and to my email address being processed for this purpose."
+msgstr "この商品が再入荷した際にメールで通知を受け取ること、およびこの目的のためにメールアドレスが処理されることに同意します。"
+
+#: includes/class-prevelstock-settings.php:143
+msgid "Get notified when it is back"
+msgstr "再入荷を通知する"
+
+#: includes/class-prevelstock-settings.php:144
+msgid "Notify me when available"
+msgstr "入荷したら通知する"
+
+#: includes/class-prevelstock-settings.php:145
+msgid "We will let you know as soon as it is back in stock. Free of charge."
+msgstr "再入荷したらすぐにお知らせします。無料です。"
+
+#: includes/class-prevelstock-settings.php:146
+msgid "Notify me"
+msgstr "通知を受け取る"
+
+#: includes/class-prevelstock-subscription.php:61
+msgid "You must tick the consent box to continue."
+msgstr "続行するには同意のチェックボックスをオンにする必要があります。"
+
+#: includes/class-prevelstock-subscription.php:72
+msgid "This product is in stock right now. You can order it directly."
+msgstr "この商品は現在在庫があります。そのままご注文いただけます。"
+
+#: includes/class-prevelstock-subscription.php:84
+msgid "Enter a valid phone number, including the country code."
+msgstr "国番号を含めて有効な電話番号を入力してください。"
+
+#: includes/class-prevelstock-subscription.php:206
+msgid "Could not save your request, please try again."
+msgstr "リクエストを保存できませんでした。もう一度お試しください。"
+
+#: includes/class-prevelstock-subscription.php:285
+msgid "Email address confirmed."
+msgstr "メールアドレスを確認しました。"
+
+#: includes/class-prevelstock-subscription.php:563
+msgid "Too many requests from this connection. Please try again later."
+msgstr "この接続からのリクエストが多すぎます。しばらくしてからもう一度お試しください。"
