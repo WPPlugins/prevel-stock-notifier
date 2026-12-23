@@ -3,7 +3,7 @@
  * Plugin Name:          Prevel Stock Notifier for WooCommerce
  * Plugin URI:           https://getprevel.com/plugins/prevel-stock-notifier/
  * Description:          Back-in-stock email alerts for out-of-stock products and variations. Stock-aware waves, double opt-in and queued sending that never slows the store down.
- * Version:              2.1.1
+ * Version:              2.1.2
  * Requires at least:    6.7
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -40,7 +40,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PREVELSTOCK_VERSION', '2.1.1' );
+define( 'PREVELSTOCK_VERSION', '2.1.2' );
 define( 'PREVELSTOCK_FILE', __FILE__ );
 define( 'PREVELSTOCK_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PREVELSTOCK_URL', plugin_dir_url( __FILE__ ) );

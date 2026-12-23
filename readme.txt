@@ -4,7 +4,7 @@ Tags: back in stock, waitlist, stock notification, out of stock, woocommerce
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.1.1
+Stable tag: 2.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -102,6 +102,10 @@ The plugin stores, for each alert: the email address the customer entered, the p
 
 == Changelog ==
 
+= 2.1.2 =
+* Plugins screen: Documentation and Support links under the description, and a Get Pro link while Stock Notifier Pro is not active.
+* Settings: one card that says what the separate Pro add-on adds, with a Get Pro button and a link to the full Pro feature list on getprevel.com. It is not shown while Pro is active.
+
 = 2.1.1 =
 * Report: the product table and the summary count only the figures they show (waiting, notified, ordered).
 * The revenue of an alert that turned into an order is no longer stored by this plugin. Prevel Stock Notifier Pro 1.2.0 records it itself.
@@ -150,6 +154,9 @@ The plugin stores, for each alert: the email address the customer entered, the p
 * Earlier 0.x versions ran on a single store. Upgrading from them keeps every alert, the log and the settings.
 
 == Upgrade Notice ==
+
+= 2.1.2 =
+Links to the documentation, support and the Pro add-on. Nothing else changes.
 
 = 2.1.1 =
 Security and report changes. If you use Prevel Stock Notifier Pro, update it to 1.2.0 together with this version.

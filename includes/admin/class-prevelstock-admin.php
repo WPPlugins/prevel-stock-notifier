@@ -29,6 +29,7 @@ class PREVELSTOCK_Admin {
 		add_action( 'admin_notices', array( __CLASS__, 'uyarilar' ) );
 		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'varliklar' ) );
 		add_filter( 'plugin_action_links_' . plugin_basename( PREVELSTOCK_FILE ), array( __CLASS__, 'eklenti_baglantilari' ) );
+		add_filter( 'plugin_row_meta', array( __CLASS__, 'satir_baglantilari' ), 10, 2 );
 	}
 
 	/**
@@ -85,7 +86,89 @@ class PREVELSTOCK_Admin {
 	public static function eklenti_baglantilari( $links ) {
 		array_unshift( $links, '<a href="' . esc_url( self::url( 'ayarlar' ) ) . '">' . esc_html__( 'Settings', 'prevel-stock-notifier' ) . '</a>' );
 
+		if ( ! self::pro_etkin() ) {
+			$links[] = '<a href="' . esc_url( self::pro_url( 'plugins' ) ) . '" target="_blank" rel="noopener">' . esc_html__( 'Get Pro', 'prevel-stock-notifier' ) . '</a>';
+		}
+
 		return $links;
+	}
+
+	/**
+	 * Documentation and Support under the plugin description on the Plugins screen.
+	 *
+	 * @param array  $links Row meta links.
+	 * @param string $dosya Plugin basename of the row.
+	 * @return array
+	 */
+	public static function satir_baglantilari( $links, $dosya ) {
+		if ( plugin_basename( PREVELSTOCK_FILE ) !== $dosya ) {
+			return $links;
+		}
+
+		$links[] = '<a href="https://getprevel.com/docs/prevel-stock-notifier/" target="_blank" rel="noopener">' . esc_html__( 'Documentation', 'prevel-stock-notifier' ) . '</a>';
+		$links[] = '<a href="https://getprevel.com/support/" target="_blank" rel="noopener">' . esc_html__( 'Support', 'prevel-stock-notifier' ) . '</a>';
+
+		return $links;
+	}
+
+	/**
+	 * Whether Stock Notifier Pro is active.
+	 *
+	 * @return bool
+	 */
+	public static function pro_etkin() {
+		return defined( 'PREVELSTOCK_PRO_VERSION' );
+	}
+
+	/**
+	 * Campaign tag that tells which link was used.
+	 *
+	 * @param string $yer Where the link sits (plugins, settings).
+	 * @return array
+	 */
+	private static function utm( $yer ) {
+		return array(
+			'utm_source'   => 'plugin',
+			'utm_medium'   => sanitize_key( $yer ),
+			'utm_campaign' => 'prevel-stock-notifier',
+		);
+	}
+
+	/**
+	 * Stock Notifier Pro checkout (Freemius).
+	 *
+	 * @param string $yer Where the link sits (plugins, settings).
+	 * @return string
+	 */
+	public static function pro_url( $yer ) {
+		return add_query_arg( self::utm( $yer ), 'https://checkout.freemius.com/plugin/48928/plan/86416/' );
+	}
+
+	/**
+	 * What Pro adds, on the plugin page at getprevel.com.
+	 *
+	 * @param string $yer Where the link sits (settings).
+	 * @return string
+	 */
+	public static function pro_ozellik_url( $yer ) {
+		return add_query_arg( self::utm( $yer ), 'https://getprevel.com/plugins/prevel-stock-notifier/' ) . '#pro';
+	}
+
+	/**
+	 * What Stock Notifier Pro adds. Shown on the settings page while Pro is not active; nothing here exists in this plugin.
+	 *
+	 * @return string[]
+	 */
+	public static function pro_ozellikleri() {
+		return array(
+			__( 'Back-in-stock alerts by WhatsApp, through your own WhatsApp Business account', 'prevel-stock-notifier' ),
+			__( 'Step-by-step WhatsApp setup with a live check of the token, number and template', 'prevel-stock-notifier' ),
+			__( 'A WhatsApp template for each site language', 'prevel-stock-notifier' ),
+			__( 'Revenue from orders placed after an alert, with click and order rates', 'prevel-stock-notifier' ),
+			__( 'Excel and CSV export of every alert', 'prevel-stock-notifier' ),
+			__( 'Send an alert by WhatsApp or on both channels from the Requests list', 'prevel-stock-notifier' ),
+			__( 'Each WhatsApp alert written into Chatwoot as a private note', 'prevel-stock-notifier' ),
+		);
 	}
 
 	/**
@@ -602,6 +685,36 @@ class PREVELSTOCK_Admin {
 
 			<p><button type="submit" class="prsn-btn prsn-btn--primary"><?php esc_html_e( 'Save settings', 'prevel-stock-notifier' ); ?></button></p>
 		</form>
+		<?php
+		if ( ! self::pro_etkin() ) {
+			self::pro_karti();
+		}
+	}
+
+	/**
+	 * One quiet card about Stock Notifier Pro under the settings, while Pro is not active.
+	 */
+	private static function pro_karti() {
+		?>
+		<section class="prsn-card prsn-pro">
+			<header class="prsn-card__head">
+				<div>
+					<h2 class="prsn-card__title"><?php esc_html_e( 'Pro', 'prevel-stock-notifier' ); ?></h2>
+					<p class="prsn-card__desc"><?php esc_html_e( 'Everything on this page stays free. Stock Notifier Pro is a separate add-on for stores that also notify by WhatsApp and want revenue figures.', 'prevel-stock-notifier' ); ?></p>
+				</div>
+			</header>
+			<div class="prsn-card__body">
+				<ul class="prsn-pro__list">
+					<?php foreach ( self::pro_ozellikleri() as $ozellik ) : ?>
+						<li><?php echo esc_html( $ozellik ); ?></li>
+					<?php endforeach; ?>
+				</ul>
+			</div>
+			<footer class="prsn-card__foot prsn-pro__foot">
+				<a class="prsn-btn prsn-btn--primary" href="<?php echo esc_url( self::pro_url( 'settings' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Get Pro', 'prevel-stock-notifier' ); ?></a>
+				<a class="prsn-pro__link" href="<?php echo esc_url( self::pro_ozellik_url( 'settings' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'See all Pro features', 'prevel-stock-notifier' ); ?></a>
+			</footer>
+		</section>
 		<?php
 	}
 

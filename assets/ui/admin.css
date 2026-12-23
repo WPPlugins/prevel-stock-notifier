@@ -134,3 +134,21 @@
 		position: static;
 	}
 }
+
+/* Stock Notifier Pro card (settings, only while Pro is not active) */
+.prsn-app .prsn-pro__list {
+	margin: 0;
+	padding-left: 1.2em;
+	list-style: disc;
+}
+
+.prsn-app .prsn-pro__list li {
+	margin: 0 0 6px;
+}
+
+.prsn-app .prsn-pro__foot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
+}

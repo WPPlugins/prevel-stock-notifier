@@ -1,9 +1,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Prevel Stock Notifier for WooCommerce 2.1.0\n"
+"Project-Id-Version: Prevel Stock Notifier for WooCommerce 2.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-stock-notifier\n"
-"POT-Creation-Date: 2026-12-19T06:54:28+00:00\n"
+"POT-Creation-Date: 2026-12-23T20:57:05+00:00\n"
 "PO-Revision-Date: 2026-12-13 00:00+0300\n"
 "Last-Translator: Prevel\n"
 "Language-Team: Prevel\n"
@@ -39,554 +39,598 @@ msgstr "Prevel"
 msgid "https://getprevel.com/"
 msgstr "https://getprevel.com/"
 
-#: includes/admin/class-prevelstock-admin.php:40 includes/admin/class-prevelstock-admin.php:41 includes/admin/class-prevelstock-admin.php:192 includes/admin/class-prevelstock-admin.php:946
+#: includes/admin/class-prevelstock-admin.php:41 includes/admin/class-prevelstock-admin.php:42 includes/admin/class-prevelstock-admin.php:275 includes/admin/class-prevelstock-admin.php:1058
 msgid "Stock Notifier"
 msgstr "Stock Notifier"
 
 #. translators: %s: contrast ratio, for example 2.9
-#: includes/admin/class-prevelstock-admin.php:71
+#: includes/admin/class-prevelstock-admin.php:72
 msgid "These two colours are hard to read together (contrast %s:1; at least 4.5:1 is recommended)."
 msgstr "De to farver er svære at læse sammen (kontrast %s:1; mindst 4.5:1 anbefales)."
 
-#: includes/admin/class-prevelstock-admin.php:86 includes/admin/class-prevelstock-admin.php:128
+#: includes/admin/class-prevelstock-admin.php:87 includes/admin/class-prevelstock-admin.php:211
 msgid "Settings"
 msgstr "Indstillinger"
 
-#: includes/admin/class-prevelstock-admin.php:126
-msgid "Requests"
-msgstr "Anmodninger"
+#: includes/admin/class-prevelstock-admin.php:90 includes/admin/class-prevelstock-admin.php:714
+msgid "Get Pro"
+msgstr "Få Pro"
 
-#: includes/admin/class-prevelstock-admin.php:127
-msgid "Report"
-msgstr "Rapport"
-
-#: includes/admin/class-prevelstock-admin.php:139
-msgid "Log"
-msgstr "Log"
-
-#: includes/admin/class-prevelstock-admin.php:152 includes/class-prevelstock-privacy.php:155
-msgid "Unconfirmed"
-msgstr "Ubekræftet"
-
-#: includes/admin/class-prevelstock-admin.php:153 includes/admin/class-prevelstock-admin.php:303 includes/admin/class-prevelstock-report-table.php:44 includes/class-prevelstock-account.php:151 includes/class-prevelstock-privacy.php:156
-msgid "Waiting"
-msgstr "Venter"
-
-#: includes/admin/class-prevelstock-admin.php:154 includes/class-prevelstock-privacy.php:157
-msgid "Queued"
-msgstr "I kø"
-
-#: includes/admin/class-prevelstock-admin.php:155 includes/admin/class-prevelstock-admin.php:304 includes/admin/class-prevelstock-report-table.php:45 includes/class-prevelstock-account.php:153 includes/class-prevelstock-privacy.php:158
-msgid "Notified"
-msgstr "Underrettet"
-
-#: includes/admin/class-prevelstock-admin.php:156 includes/admin/class-prevelstock-admin.php:305 includes/admin/class-prevelstock-report-table.php:46 includes/class-prevelstock-privacy.php:159
-msgid "Ordered"
-msgstr "Bestilt"
-
-#: includes/admin/class-prevelstock-admin.php:157 includes/class-prevelstock-privacy.php:160
-msgid "Error"
-msgstr "Fejl"
-
-#: includes/admin/class-prevelstock-admin.php:158 includes/class-prevelstock-privacy.php:161
-msgid "Cancelled"
-msgstr "Annulleret"
-
-#: includes/admin/class-prevelstock-admin.php:183
-msgid "You do not have permission to view this page."
-msgstr "Du har ikke tilladelse til at se denne side."
-
-#: includes/admin/class-prevelstock-admin.php:201
-msgid "Help"
-msgstr "Hjælp"
-
-#: includes/admin/class-prevelstock-admin.php:202
+#: includes/admin/class-prevelstock-admin.php:108 includes/admin/class-prevelstock-admin.php:285
 msgid "Documentation"
 msgstr "Dokumentation"
 
-#: includes/admin/class-prevelstock-admin.php:203
+#: includes/admin/class-prevelstock-admin.php:109 includes/admin/class-prevelstock-admin.php:286
 msgid "Support"
 msgstr "Support"
 
-#: includes/admin/class-prevelstock-admin.php:207
+#: includes/admin/class-prevelstock-admin.php:164
+msgid "Back-in-stock alerts by WhatsApp, through your own WhatsApp Business account"
+msgstr "Besked via WhatsApp, når en vare er på lager igen, fra din egen WhatsApp Business-konto"
+
+#: includes/admin/class-prevelstock-admin.php:165
+msgid "Step-by-step WhatsApp setup with a live check of the token, number and template"
+msgstr "Trin-for-trin-opsætning af WhatsApp med live tjek af adgangstoken, nummer og skabelon"
+
+#: includes/admin/class-prevelstock-admin.php:166
+msgid "A WhatsApp template for each site language"
+msgstr "En WhatsApp-skabelon for hvert sprog på webstedet"
+
+#: includes/admin/class-prevelstock-admin.php:167
+msgid "Revenue from orders placed after an alert, with click and order rates"
+msgstr "Omsætning fra ordrer afgivet efter en anmodning, med klikrate og ordrerate"
+
+#: includes/admin/class-prevelstock-admin.php:168
+msgid "Excel and CSV export of every alert"
+msgstr "Eksport til Excel og CSV af alle anmodninger"
+
+#: includes/admin/class-prevelstock-admin.php:169
+msgid "Send an alert by WhatsApp or on both channels from the Requests list"
+msgstr "Send en anmodning via WhatsApp eller begge kanaler fra listen Anmodninger"
+
+#: includes/admin/class-prevelstock-admin.php:170
+msgid "Each WhatsApp alert written into Chatwoot as a private note"
+msgstr "Hver WhatsApp-besked skrevet i Chatwoot som en privat note"
+
+#: includes/admin/class-prevelstock-admin.php:209
+msgid "Requests"
+msgstr "Anmodninger"
+
+#: includes/admin/class-prevelstock-admin.php:210
+msgid "Report"
+msgstr "Rapport"
+
+#: includes/admin/class-prevelstock-admin.php:222
+msgid "Log"
+msgstr "Log"
+
+#: includes/admin/class-prevelstock-admin.php:235 includes/class-prevelstock-privacy.php:155
+msgid "Unconfirmed"
+msgstr "Ubekræftet"
+
+#: includes/admin/class-prevelstock-admin.php:236 includes/admin/class-prevelstock-admin.php:384 includes/admin/class-prevelstock-report-table.php:44 includes/class-prevelstock-account.php:151 includes/class-prevelstock-privacy.php:156
+msgid "Waiting"
+msgstr "Venter"
+
+#: includes/admin/class-prevelstock-admin.php:237 includes/class-prevelstock-privacy.php:157
+msgid "Queued"
+msgstr "I kø"
+
+#: includes/admin/class-prevelstock-admin.php:238 includes/admin/class-prevelstock-admin.php:385 includes/admin/class-prevelstock-report-table.php:45 includes/class-prevelstock-account.php:153 includes/class-prevelstock-privacy.php:158
+msgid "Notified"
+msgstr "Underrettet"
+
+#: includes/admin/class-prevelstock-admin.php:239 includes/admin/class-prevelstock-admin.php:386 includes/admin/class-prevelstock-report-table.php:46 includes/class-prevelstock-privacy.php:159
+msgid "Ordered"
+msgstr "Bestilt"
+
+#: includes/admin/class-prevelstock-admin.php:240 includes/class-prevelstock-privacy.php:160
+msgid "Error"
+msgstr "Fejl"
+
+#: includes/admin/class-prevelstock-admin.php:241 includes/class-prevelstock-privacy.php:161
+msgid "Cancelled"
+msgstr "Annulleret"
+
+#: includes/admin/class-prevelstock-admin.php:266
+msgid "You do not have permission to view this page."
+msgstr "Du har ikke tilladelse til at se denne side."
+
+#: includes/admin/class-prevelstock-admin.php:284
+msgid "Help"
+msgstr "Hjælp"
+
+#: includes/admin/class-prevelstock-admin.php:290
 msgid "Sections"
 msgstr "Sektioner"
 
-#: includes/admin/class-prevelstock-admin.php:257
+#: includes/admin/class-prevelstock-admin.php:340
 msgid "Search"
 msgstr "Søg"
 
-#: includes/admin/class-prevelstock-admin.php:306
+#: includes/admin/class-prevelstock-admin.php:387
 msgid "All requests"
 msgstr "Alle anmodninger"
 
-#: includes/admin/class-prevelstock-admin.php:331
+#: includes/admin/class-prevelstock-admin.php:412
 msgid "By product and variation"
 msgstr "Efter produkt og variation"
 
-#: includes/admin/class-prevelstock-admin.php:332
+#: includes/admin/class-prevelstock-admin.php:413
 msgid "The waiting column shows how much of which product and size to reorder."
 msgstr "Kolonnen Venter viser, hvor meget af hvilket produkt og hvilken størrelse du skal bestille hjem igen."
 
-#: includes/admin/class-prevelstock-admin.php:345
+#: includes/admin/class-prevelstock-admin.php:426
 msgid "Search product"
 msgstr "Søg efter produkt"
 
-#: includes/admin/class-prevelstock-admin.php:373
+#: includes/admin/class-prevelstock-admin.php:454
 msgid "System"
 msgstr "System"
 
-#: includes/admin/class-prevelstock-admin.php:398
+#: includes/admin/class-prevelstock-admin.php:479
 msgid "Latest 200 entries"
 msgstr "Seneste 200 poster"
 
-#: includes/admin/class-prevelstock-admin.php:404
+#: includes/admin/class-prevelstock-admin.php:485
 msgid "Nothing logged yet"
 msgstr "Intet logget endnu"
 
-#: includes/admin/class-prevelstock-admin.php:405
+#: includes/admin/class-prevelstock-admin.php:486
 msgid "Every sent notification and every error appears here."
 msgstr "Hver sendt besked og hver fejl vises her."
 
-#: includes/admin/class-prevelstock-admin.php:412 includes/class-prevelstock-account.php:163
+#: includes/admin/class-prevelstock-admin.php:493 includes/class-prevelstock-account.php:163
 msgid "Date"
 msgstr "Dato"
 
-#: includes/admin/class-prevelstock-admin.php:413
+#: includes/admin/class-prevelstock-admin.php:494
 msgid "Channel"
 msgstr "Kanal"
 
-#: includes/admin/class-prevelstock-admin.php:414
+#: includes/admin/class-prevelstock-admin.php:495
 msgid "Recipient"
 msgstr "Modtager"
 
-#: includes/admin/class-prevelstock-admin.php:415
+#: includes/admin/class-prevelstock-admin.php:496
 msgid "Result"
 msgstr "Resultat"
 
-#: includes/admin/class-prevelstock-admin.php:416
+#: includes/admin/class-prevelstock-admin.php:497
 msgid "Message"
 msgstr "Besked"
 
-#: includes/admin/class-prevelstock-admin.php:427
+#: includes/admin/class-prevelstock-admin.php:508
 msgid "OK"
 msgstr "OK"
 
-#: includes/admin/class-prevelstock-admin.php:429 includes/class-prevelstock-account.php:155
+#: includes/admin/class-prevelstock-admin.php:510 includes/class-prevelstock-account.php:155
 msgid "Failed"
 msgstr "Mislykkedes"
 
-#: includes/admin/class-prevelstock-admin.php:464
+#: includes/admin/class-prevelstock-admin.php:545
 msgid "General"
 msgstr "Generelt"
 
-#: includes/admin/class-prevelstock-admin.php:467 includes/class-prevelstock-privacy.php:48 includes/class-prevelstock-privacy.php:61 includes/class-prevelstock-privacy.php:106
+#: includes/admin/class-prevelstock-admin.php:548 includes/class-prevelstock-privacy.php:48 includes/class-prevelstock-privacy.php:61 includes/class-prevelstock-privacy.php:106
 msgid "Stock alerts"
 msgstr "Lagerbeskeder"
 
-#: includes/admin/class-prevelstock-admin.php:467
+#: includes/admin/class-prevelstock-admin.php:548
 msgid "Show the button and accept new alerts."
 msgstr "Vis knappen og modtag nye anmodninger."
 
-#: includes/admin/class-prevelstock-admin.php:468
+#: includes/admin/class-prevelstock-admin.php:549
 msgid "Automatic sending"
 msgstr "Automatisk udsendelse"
 
-#: includes/admin/class-prevelstock-admin.php:468
+#: includes/admin/class-prevelstock-admin.php:549
 msgid "Notify customers as soon as the product is back in stock. When off, alerts wait and you send them from the Requests tab."
 msgstr "Giv kunderne besked, så snart produktet er tilbage på lager. Når det er slået fra, venter anmodningerne, og du sender dem fra fanen Anmodninger."
 
-#: includes/admin/class-prevelstock-admin.php:469
+#: includes/admin/class-prevelstock-admin.php:550
 msgid "Wave multiplier"
 msgstr "Bølgemultiplikator"
 
-#: includes/admin/class-prevelstock-admin.php:469
+#: includes/admin/class-prevelstock-admin.php:550
 msgid "When fewer items come back than people are waiting, stock × this number of people are notified first. With enough stock everyone is notified at once."
 msgstr "Når færre varer kommer hjem, end der er personer, der venter, får lager × dette tal personer besked først. Med nok lager får alle besked på én gang."
 
-#: includes/admin/class-prevelstock-admin.php:470
+#: includes/admin/class-prevelstock-admin.php:551
 msgid "Hours between waves"
 msgstr "Timer mellem bølger"
 
-#: includes/admin/class-prevelstock-admin.php:471
+#: includes/admin/class-prevelstock-admin.php:552
 msgid "Notifications per alert"
 msgstr "Beskeder pr. anmodning"
 
-#: includes/admin/class-prevelstock-admin.php:471
+#: includes/admin/class-prevelstock-admin.php:552
 msgid "A customer who did not buy is notified again at the next restock, up to this many times. 0 means no limit."
 msgstr "En kunde, der ikke har købt, får besked igen ved næste påfyldning, op til så mange gange. 0 betyder ingen grænse."
 
-#: includes/admin/class-prevelstock-admin.php:472
+#: includes/admin/class-prevelstock-admin.php:553
 msgid "Messages per person"
 msgstr "Beskeder pr. person"
 
-#: includes/admin/class-prevelstock-admin.php:473
+#: includes/admin/class-prevelstock-admin.php:554
 msgid "Within (hours)"
 msgstr "Inden for (timer)"
 
-#: includes/admin/class-prevelstock-admin.php:473
+#: includes/admin/class-prevelstock-admin.php:554
 msgid "Many messages to the same person in a short time annoy customers and lead to spam reports."
 msgstr "Mange beskeder til den samme person på kort tid irriterer kunderne og fører til spamrapporter."
 
-#: includes/admin/class-prevelstock-admin.php:474
+#: includes/admin/class-prevelstock-admin.php:555
 msgid "Emails per minute"
 msgstr "E-mails pr. minut"
 
-#: includes/admin/class-prevelstock-admin.php:481 includes/admin/class-prevelstock-list-table.php:48 includes/class-prevelstock-frontend.php:526 includes/class-prevelstock-privacy.php:114 includes/class-prevelstock-queue.php:547
+#: includes/admin/class-prevelstock-admin.php:562 includes/admin/class-prevelstock-list-table.php:48 includes/class-prevelstock-frontend.php:543 includes/class-prevelstock-privacy.php:114 includes/class-prevelstock-queue.php:547
 msgid "Email"
 msgstr "E-mail"
 
-#: includes/admin/class-prevelstock-admin.php:482
+#: includes/admin/class-prevelstock-admin.php:563
 msgid "Leave a text empty to use the default, which is translated into the visitor's language."
 msgstr "Lad en tekst stå tom for at bruge standardteksten, som oversættes til den besøgendes sprog."
 
-#: includes/admin/class-prevelstock-admin.php:484
+#: includes/admin/class-prevelstock-admin.php:565
 msgid "Email notifications"
 msgstr "Beskeder via e-mail"
 
-#: includes/admin/class-prevelstock-admin.php:485
+#: includes/admin/class-prevelstock-admin.php:566
 msgid "Double opt-in"
 msgstr "Bekræftet tilmelding"
 
-#: includes/admin/class-prevelstock-admin.php:485
+#: includes/admin/class-prevelstock-admin.php:566
 msgid "Send a confirmation email first; the alert starts only after the customer clicks the link. Signed-in customers using their own account email are not asked."
 msgstr "Send først en bekræftelsesmail. Anmodningen starter først, når kunden har klikket på linket. Loggede kunder, der bruger e-mailadressen fra deres egen konto, bliver ikke spurgt."
 
-#: includes/admin/class-prevelstock-admin.php:486
+#: includes/admin/class-prevelstock-admin.php:567
 msgid "Subject"
 msgstr "Emne"
 
-#: includes/admin/class-prevelstock-admin.php:487
+#: includes/admin/class-prevelstock-admin.php:568
 msgid "Heading"
 msgstr "Overskrift"
 
-#: includes/admin/class-prevelstock-admin.php:488
+#: includes/admin/class-prevelstock-admin.php:569
 msgid "Body"
 msgstr "Indhold"
 
-#: includes/admin/class-prevelstock-admin.php:488
+#: includes/admin/class-prevelstock-admin.php:569
 msgid "Placeholders: {product_card} (image, name, price and button) {name} {product} {variation} {price} {product_url} {button} {unsubscribe} {store}"
 msgstr "Pladsholdere: {product_card} (billede, navn, pris og knap) {name} {product} {variation} {price} {product_url} {button} {unsubscribe} {store}"
 
-#: includes/admin/class-prevelstock-admin.php:489 includes/admin/class-prevelstock-admin.php:536
+#: includes/admin/class-prevelstock-admin.php:570 includes/admin/class-prevelstock-admin.php:617
 msgid "Button label"
 msgstr "Knaptekst"
 
-#: includes/admin/class-prevelstock-admin.php:490
+#: includes/admin/class-prevelstock-admin.php:571
 msgid "From name"
 msgstr "Afsendernavn"
 
-#: includes/admin/class-prevelstock-admin.php:490
+#: includes/admin/class-prevelstock-admin.php:571
 msgid "Empty: the WooCommerce email sender name."
 msgstr "Tom: afsendernavnet for WooCommerce-e-mails."
 
-#: includes/admin/class-prevelstock-admin.php:491
+#: includes/admin/class-prevelstock-admin.php:572
 msgid "From address"
 msgstr "Afsenderadresse"
 
-#: includes/admin/class-prevelstock-admin.php:491
+#: includes/admin/class-prevelstock-admin.php:572
 msgid "Empty: the WooCommerce email sender address."
 msgstr "Tom: afsenderadressen for WooCommerce-e-mails."
 
-#: includes/admin/class-prevelstock-admin.php:492
+#: includes/admin/class-prevelstock-admin.php:573
 msgid "Accent colour"
 msgstr "Accentfarve"
 
-#: includes/admin/class-prevelstock-admin.php:492
+#: includes/admin/class-prevelstock-admin.php:573
 msgid "Empty: the WooCommerce email base colour."
 msgstr "Tom: basisfarven for WooCommerce-e-mails."
 
-#: includes/admin/class-prevelstock-admin.php:493
+#: includes/admin/class-prevelstock-admin.php:574
 msgid "Logo width (px)"
 msgstr "Logobredde (px)"
 
-#: includes/admin/class-prevelstock-admin.php:498
+#: includes/admin/class-prevelstock-admin.php:579
 msgid "Separate SMTP account"
 msgstr "Separat SMTP-konto"
 
-#: includes/admin/class-prevelstock-admin.php:499
+#: includes/admin/class-prevelstock-admin.php:580
 msgid "Optional. Many mail providers limit daily sending; when stock alerts use up that limit, order emails fail. A separate account keeps them apart."
 msgstr "Valgfri. Mange mailudbydere begrænser den daglige udsendelse. Når lagerbeskeder bruger grænsen op, fejler ordremails. En separat konto holder dem adskilt."
 
-#: includes/admin/class-prevelstock-admin.php:501
+#: includes/admin/class-prevelstock-admin.php:582
 msgid "Use this SMTP account"
 msgstr "Brug denne SMTP-konto"
 
-#: includes/admin/class-prevelstock-admin.php:502
+#: includes/admin/class-prevelstock-admin.php:583
 msgid "Host"
 msgstr "Host"
 
-#: includes/admin/class-prevelstock-admin.php:503
+#: includes/admin/class-prevelstock-admin.php:584
 msgid "Port"
 msgstr "Port"
 
-#: includes/admin/class-prevelstock-admin.php:504
+#: includes/admin/class-prevelstock-admin.php:585
 msgid "Encryption (tls or ssl)"
 msgstr "Kryptering (tls eller ssl)"
 
-#: includes/admin/class-prevelstock-admin.php:505
+#: includes/admin/class-prevelstock-admin.php:586
 msgid "Username"
 msgstr "Brugernavn"
 
-#: includes/admin/class-prevelstock-admin.php:506
+#: includes/admin/class-prevelstock-admin.php:587
 msgid "Password"
 msgstr "Adgangskode"
 
-#: includes/admin/class-prevelstock-admin.php:507
+#: includes/admin/class-prevelstock-admin.php:588
 msgid "Warn above (emails per day)"
 msgstr "Advar over (e-mails pr. dag)"
 
-#: includes/admin/class-prevelstock-admin.php:507
+#: includes/admin/class-prevelstock-admin.php:588
 msgid "Without a separate account, a warning appears once this many alerts were sent in 24 hours. 0 turns it off."
 msgstr "Uden en separat konto vises en advarsel, når så mange beskeder er sendt inden for 24 timer. 0 slår den fra."
 
-#: includes/admin/class-prevelstock-admin.php:519
+#: includes/admin/class-prevelstock-admin.php:600
 msgid "Storefront"
 msgstr "Butiksvisning"
 
-#: includes/admin/class-prevelstock-admin.php:520
+#: includes/admin/class-prevelstock-admin.php:601
 msgid "With nothing chosen the button and the form follow your theme. Changes show in the preview at once and on the store after saving."
 msgstr "Hvis intet er valgt, følger knappen og formularen dit tema. Ændringer vises med det samme i forhåndsvisningen og i butikken, når du har gemt."
 
-#: includes/admin/class-prevelstock-admin.php:529
+#: includes/admin/class-prevelstock-admin.php:610
 msgid "Form layout"
 msgstr "Formularens layout"
 
-#: includes/admin/class-prevelstock-admin.php:532
+#: includes/admin/class-prevelstock-admin.php:613
 msgid "Dialog: opens when the button is clicked"
 msgstr "Dialog: åbner, når der klikkes på knappen"
 
-#: includes/admin/class-prevelstock-admin.php:533
+#: includes/admin/class-prevelstock-admin.php:614
 msgid "Inline: the form is shown on the product page"
 msgstr "På siden: formularen vises på produktsiden"
 
-#: includes/admin/class-prevelstock-admin.php:537
+#: includes/admin/class-prevelstock-admin.php:618
 msgid "Text under the button"
 msgstr "Tekst under knappen"
 
-#: includes/admin/class-prevelstock-admin.php:537
+#: includes/admin/class-prevelstock-admin.php:618
 msgid "Empty: the default text."
 msgstr "Tom: standardteksten."
 
-#: includes/admin/class-prevelstock-admin.php:538
+#: includes/admin/class-prevelstock-admin.php:619
 msgid "Show the text under the button"
 msgstr "Vis teksten under knappen"
 
-#: includes/admin/class-prevelstock-admin.php:539
+#: includes/admin/class-prevelstock-admin.php:620
 msgid "Form title"
 msgstr "Formularens titel"
 
-#: includes/admin/class-prevelstock-admin.php:540
+#: includes/admin/class-prevelstock-admin.php:621
 msgid "Submit button label"
 msgstr "Tekst på send-knappen"
 
-#: includes/admin/class-prevelstock-admin.php:541
+#: includes/admin/class-prevelstock-admin.php:622
 msgid "Bell icon on the button"
 msgstr "Klokkeikon på knappen"
 
-#: includes/admin/class-prevelstock-admin.php:542
+#: includes/admin/class-prevelstock-admin.php:623
 msgid "Button colour"
 msgstr "Knapfarve"
 
-#: includes/admin/class-prevelstock-admin.php:542
+#: includes/admin/class-prevelstock-admin.php:623
 msgid "Empty: your theme's button."
 msgstr "Tom: dit temas knap."
 
-#: includes/admin/class-prevelstock-admin.php:543
+#: includes/admin/class-prevelstock-admin.php:624
 msgid "Button text colour"
 msgstr "Knaptekstfarve"
 
-#: includes/admin/class-prevelstock-admin.php:543
+#: includes/admin/class-prevelstock-admin.php:624
 msgid "Empty: black or white, whichever reads better."
 msgstr "Tom: sort eller hvid, det der er lettest at læse."
 
-#: includes/admin/class-prevelstock-admin.php:544
+#: includes/admin/class-prevelstock-admin.php:625
 msgid "Button colour on hover"
 msgstr "Knapfarve ved hover"
 
-#: includes/admin/class-prevelstock-admin.php:544
+#: includes/admin/class-prevelstock-admin.php:625
 msgid "Empty: a little darker than the button colour."
 msgstr "Tom: lidt mørkere end knapfarven."
 
-#: includes/admin/class-prevelstock-admin.php:550
+#: includes/admin/class-prevelstock-admin.php:631
 msgid "Corners"
 msgstr "Hjørner"
 
-#: includes/admin/class-prevelstock-admin.php:553 includes/admin/class-prevelstock-admin.php:564
+#: includes/admin/class-prevelstock-admin.php:634 includes/admin/class-prevelstock-admin.php:645
 msgid "From the theme"
 msgstr "Fra temaet"
 
-#: includes/admin/class-prevelstock-admin.php:554
+#: includes/admin/class-prevelstock-admin.php:635
 msgid "Square"
 msgstr "Skarpe"
 
-#: includes/admin/class-prevelstock-admin.php:555
+#: includes/admin/class-prevelstock-admin.php:636
 msgid "Slightly rounded"
 msgstr "Let afrundede"
 
-#: includes/admin/class-prevelstock-admin.php:556
+#: includes/admin/class-prevelstock-admin.php:637
 msgid "Rounded"
 msgstr "Afrundede"
 
-#: includes/admin/class-prevelstock-admin.php:561
+#: includes/admin/class-prevelstock-admin.php:642
 msgid "Button size"
 msgstr "Knapstørrelse"
 
-#: includes/admin/class-prevelstock-admin.php:565
+#: includes/admin/class-prevelstock-admin.php:646
 msgid "Small"
 msgstr "Lille"
 
-#: includes/admin/class-prevelstock-admin.php:566
+#: includes/admin/class-prevelstock-admin.php:647
 msgid "Medium"
 msgstr "Mellem"
 
-#: includes/admin/class-prevelstock-admin.php:567
+#: includes/admin/class-prevelstock-admin.php:648
 msgid "Large"
 msgstr "Stor"
 
-#: includes/admin/class-prevelstock-admin.php:569
+#: includes/admin/class-prevelstock-admin.php:650
 msgid "Every size keeps a touch area of at least 44 px."
 msgstr "Alle størrelser beholder et trykfelt på mindst 44 px."
 
-#: includes/admin/class-prevelstock-admin.php:571
+#: includes/admin/class-prevelstock-admin.php:652
 msgid "Full width button"
 msgstr "Knap i fuld bredde"
 
-#: includes/admin/class-prevelstock-admin.php:572
+#: includes/admin/class-prevelstock-admin.php:653
 msgid "Custom CSS class"
 msgstr "Tilpasset CSS-klasse"
 
-#: includes/admin/class-prevelstock-admin.php:572
+#: includes/admin/class-prevelstock-admin.php:653
 msgid "Added to the button and the form, so your theme's CSS can style them."
 msgstr "Føjes til knappen og formularen, så dit temas CSS kan style dem."
 
-#: includes/admin/class-prevelstock-admin.php:573
+#: includes/admin/class-prevelstock-admin.php:654
 msgid "Bell on out-of-stock swatches"
 msgstr "Klokke på udsolgte swatches"
 
-#: includes/admin/class-prevelstock-admin.php:573
+#: includes/admin/class-prevelstock-admin.php:654
 msgid "For Flatsome variation swatches; has no effect with other themes."
 msgstr "Til Flatsome-variationsswatches. Med andre temaer har det ingen effekt."
 
-#: includes/admin/class-prevelstock-admin.php:577 includes/admin/class-prevelstock-admin.php:578
+#: includes/admin/class-prevelstock-admin.php:658 includes/admin/class-prevelstock-admin.php:659
 msgid "Preview"
 msgstr "Forhåndsvisning"
 
-#: includes/admin/class-prevelstock-admin.php:579
+#: includes/admin/class-prevelstock-admin.php:660
 msgid "Drawn with your theme's styles; a page builder or custom CSS on product pages can still change it there."
 msgstr "Tegnet med dit temas stilarter; en sidebygger eller tilpasset CSS på produktsider kan stadig ændre den der."
 
-#: includes/admin/class-prevelstock-admin.php:587
+#: includes/admin/class-prevelstock-admin.php:668
 msgid "Consent and tracking"
 msgstr "Samtykke og sporing"
 
-#: includes/admin/class-prevelstock-admin.php:590
+#: includes/admin/class-prevelstock-admin.php:671
 msgid "Consent text"
 msgstr "Samtykketekst"
 
-#: includes/admin/class-prevelstock-admin.php:590
+#: includes/admin/class-prevelstock-admin.php:671
 msgid "A link to your privacy policy is allowed."
 msgstr "Et link til din privatlivspolitik er tilladt."
 
-#: includes/admin/class-prevelstock-admin.php:591
+#: includes/admin/class-prevelstock-admin.php:672
 msgid "Consent text version"
 msgstr "Version af samtykketeksten"
 
-#: includes/admin/class-prevelstock-admin.php:591
+#: includes/admin/class-prevelstock-admin.php:672
 msgid "Increase it when you change the text; every alert stores the version it was given for."
 msgstr "Hæv den, når du ændrer teksten. Hver anmodning gemmer den version, samtykket blev givet til."
 
-#: includes/admin/class-prevelstock-admin.php:592
+#: includes/admin/class-prevelstock-admin.php:673
 msgid "UTM parameters on links"
 msgstr "UTM-parametre på links"
 
-#: includes/admin/class-prevelstock-admin.php:592
+#: includes/admin/class-prevelstock-admin.php:673
 msgid "Visits from notifications appear as their own source in analytics."
 msgstr "Besøg fra beskeder vises som en separat kilde i analysen."
 
-#: includes/admin/class-prevelstock-admin.php:593
+#: includes/admin/class-prevelstock-admin.php:674
 msgid "Delete data on uninstall"
 msgstr "Slet data ved afinstallation"
 
-#: includes/admin/class-prevelstock-admin.php:593
+#: includes/admin/class-prevelstock-admin.php:674
 msgid "Remove all alerts, logs and settings when the plugin is deleted."
 msgstr "Fjern alle anmodninger, logs og indstillinger, når pluginet slettes."
 
-#: includes/admin/class-prevelstock-admin.php:605
+#: includes/admin/class-prevelstock-admin.php:686
 msgid "Save settings"
 msgstr "Gem indstillinger"
 
-#: includes/admin/class-prevelstock-admin.php:762
+#: includes/admin/class-prevelstock-admin.php:702
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin/class-prevelstock-admin.php:703
+msgid "Everything on this page stays free. Stock Notifier Pro is a separate add-on for stores that also notify by WhatsApp and want revenue figures."
+msgstr "Alt på denne side forbliver gratis. Stock Notifier Pro er en separat tilføjelse til butikker, der også vil give besked via WhatsApp og se omsætningstal."
+
+#: includes/admin/class-prevelstock-admin.php:715
+msgid "See all Pro features"
+msgstr "Se alle Pro-funktioner"
+
+#: includes/admin/class-prevelstock-admin.php:874
 msgid "On"
 msgstr "Til"
 
-#: includes/admin/class-prevelstock-admin.php:763
+#: includes/admin/class-prevelstock-admin.php:875
 msgid "Off"
 msgstr "Fra"
 
-#: includes/admin/class-prevelstock-admin.php:841
+#: includes/admin/class-prevelstock-admin.php:953
 msgid "Set in wp-config.php"
 msgstr "Angivet i wp-config.php"
 
-#: includes/admin/class-prevelstock-admin.php:842
+#: includes/admin/class-prevelstock-admin.php:954
 msgid "The value comes from a wp-config.php constant; it cannot be changed here and is never written to the database."
 msgstr "Værdien kommer fra en konstant i wp-config.php. Den kan ikke ændres her og skrives aldrig til databasen."
 
-#: includes/admin/class-prevelstock-admin.php:857
+#: includes/admin/class-prevelstock-admin.php:969
 msgid "Saved. Type a new value to change it."
 msgstr "Gemt. Skriv en ny værdi for at ændre den."
 
-#: includes/admin/class-prevelstock-admin.php:945
+#: includes/admin/class-prevelstock-admin.php:1057
 msgid "You are not allowed to change these settings. Ask a store manager or administrator."
 msgstr "Du har ikke tilladelse til at ændre disse indstillinger. Spørg en butiksadministrator eller en administrator."
 
-#: includes/admin/class-prevelstock-admin.php:1156
+#: includes/admin/class-prevelstock-admin.php:1274
 msgid "Update Prevel Stock Notifier Pro to 1.1.0 or newer to send WhatsApp notifications again. Your WhatsApp settings and alerts are kept."
 msgstr "Opdater Prevel Stock Notifier Pro til 1.1.0 eller nyere for at sende WhatsApp-beskeder igen. Dine WhatsApp-indstillinger og beskeder bevares."
 
-#: includes/admin/class-prevelstock-admin.php:1166
+#: includes/admin/class-prevelstock-admin.php:1284
 msgid "WhatsApp notifications are now part of Prevel Stock Notifier Pro. Your WhatsApp settings and alerts are kept."
 msgstr "WhatsApp-beskeder er nu en del af Prevel Stock Notifier Pro. Dine WhatsApp-indstillinger og beskeder bevares."
 
-#: includes/admin/class-prevelstock-admin.php:1168
+#: includes/admin/class-prevelstock-admin.php:1286
 msgid "Dismiss"
 msgstr "Afvis"
 
-#: includes/admin/class-prevelstock-admin.php:1202 includes/class-prevelstock-account.php:219
+#: includes/admin/class-prevelstock-admin.php:1320 includes/class-prevelstock-account.php:219 includes/class-prevelstock-frontend.php:821
 msgid "This page has expired. Reload and try again."
 msgstr "Denne side er udløbet. Genindlæs den, og prøv igen."
 
-#: includes/admin/class-prevelstock-admin.php:1204
+#: includes/admin/class-prevelstock-admin.php:1322
 msgid "Settings saved."
 msgstr "Indstillinger gemt."
 
 #. translators: %d: number of alerts
-#: includes/admin/class-prevelstock-admin.php:1217
+#: includes/admin/class-prevelstock-admin.php:1335
 msgid "%d alert queued for sending. Delivery takes about a minute."
 msgid_plural "%d alerts queued for sending. Delivery takes about a minute."
 msgstr[0] "%d anmodning er sat i kø til udsendelse. Levering tager omkring et minut."
 msgstr[1] "%d anmodninger er sat i kø til udsendelse. Levering tager omkring et minut."
 
 #. translators: %d: number of alerts
-#: includes/admin/class-prevelstock-admin.php:1220
+#: includes/admin/class-prevelstock-admin.php:1338
 msgid "%d alert updated."
 msgid_plural "%d alerts updated."
 msgstr[0] "%d anmodning opdateret."
 msgstr[1] "%d anmodninger opdateret."
 
 #. translators: %d: number of skipped alerts
-#: includes/admin/class-prevelstock-admin.php:1227
+#: includes/admin/class-prevelstock-admin.php:1345
 msgid "%d skipped: no address on the chosen channel."
 msgid_plural "%d skipped: no address on the chosen channel."
 msgstr[0] "%d sprunget over: ingen adresse på den valgte kanal."
 msgstr[1] "%d sprunget over: ingen adresse på den valgte kanal."
 
-#: includes/admin/class-prevelstock-admin.php:1237
+#: includes/admin/class-prevelstock-admin.php:1355
 msgid "Action Scheduler is not available, so no notifications can be sent. It ships with WooCommerce; check that WooCommerce is active."
 msgstr "Action Scheduler er ikke tilgængelig, så der kan ikke sendes beskeder. Den følger med WooCommerce, så kontroller, at WooCommerce er aktivt."
 
 #. translators: %d: emails sent in the last 24 hours
-#: includes/admin/class-prevelstock-admin.php:1268
+#: includes/admin/class-prevelstock-admin.php:1386
 msgid "%d alert emails were sent in the last 24 hours through the store's own mail account, which order emails also use. A separate SMTP account in Settings keeps order emails safe on busy days."
 msgstr "Der blev sendt %d e-mails inden for de seneste 24 timer via butikkens egen mailkonto, som også bruges til ordremails. En separat SMTP-konto under Indstillinger holder ordremails sikre på travle dage."
 
@@ -630,7 +674,7 @@ msgstr "Annuller anmodning"
 msgid "Delete permanently"
 msgstr "Slet permanent"
 
-#: includes/admin/class-prevelstock-list-table.php:140 includes/admin/class-prevelstock-report-table.php:89
+#: includes/admin/class-prevelstock-list-table.php:140 includes/admin/class-prevelstock-report-table.php:95
 msgid "All"
 msgstr "Alle"
 
@@ -651,15 +695,15 @@ msgstr "udsolgt"
 msgid "Visitors cannot open this page; no notification is sent."
 msgstr "Besøgende kan ikke åbne denne side, så der sendes ingen besked."
 
-#: includes/admin/class-prevelstock-list-table.php:272 includes/admin/class-prevelstock-report-table.php:281
+#: includes/admin/class-prevelstock-list-table.php:272 includes/admin/class-prevelstock-report-table.php:293
 msgid "not published"
 msgstr "ikke udgivet"
 
-#: includes/admin/class-prevelstock-list-table.php:278 includes/admin/class-prevelstock-report-table.php:275
+#: includes/admin/class-prevelstock-list-table.php:278 includes/admin/class-prevelstock-report-table.php:287
 msgid "Edit product"
 msgstr "Rediger produkt"
 
-#: includes/admin/class-prevelstock-list-table.php:304 includes/admin/class-prevelstock-report-table.php:304
+#: includes/admin/class-prevelstock-list-table.php:304 includes/admin/class-prevelstock-report-table.php:316
 msgid "whole product"
 msgstr "hele produktet"
 
@@ -687,23 +731,23 @@ msgstr "Ingen anmodninger endnu."
 msgid "Stock"
 msgstr "Lager"
 
-#: includes/admin/class-prevelstock-report-table.php:90 includes/class-prevelstock-frontend.php:176
+#: includes/admin/class-prevelstock-report-table.php:96 includes/class-prevelstock-frontend.php:177
 msgid "Out of stock"
 msgstr "Udsolgt"
 
-#: includes/admin/class-prevelstock-report-table.php:91
+#: includes/admin/class-prevelstock-report-table.php:97
 msgid "In stock"
 msgstr "På lager"
 
-#: includes/admin/class-prevelstock-report-table.php:270
+#: includes/admin/class-prevelstock-report-table.php:282
 msgid "View requests"
 msgstr "Vis anmodninger"
 
-#: includes/admin/class-prevelstock-report-table.php:326
+#: includes/admin/class-prevelstock-report-table.php:338
 msgid "yes"
 msgstr "ja"
 
-#: includes/admin/class-prevelstock-report-table.php:356
+#: includes/admin/class-prevelstock-report-table.php:371
 msgid "No data yet."
 msgstr "Ingen data endnu."
 
@@ -736,7 +780,7 @@ msgstr "Købt"
 msgid "in stock now"
 msgstr "nu på lager"
 
-#: includes/class-prevelstock-account.php:194 includes/class-prevelstock-frontend.php:756
+#: includes/class-prevelstock-account.php:194 includes/class-prevelstock-frontend.php:779
 msgid "Stop following"
 msgstr "Stop med at følge"
 
@@ -792,109 +836,109 @@ msgstr "her"
 msgid "there"
 msgstr "kære kunde"
 
-#: includes/class-prevelstock-frontend.php:137
+#: includes/class-prevelstock-frontend.php:138
 msgid "Sorry, you are not allowed to view this page."
 msgstr "Du har desværre ikke tilladelse til at se denne side."
 
-#: includes/class-prevelstock-frontend.php:279
+#: includes/class-prevelstock-frontend.php:280
 msgid "Saving…"
 msgstr "Gemmer…"
 
-#: includes/class-prevelstock-frontend.php:280 includes/class-prevelstock-subscription.php:57 includes/class-prevelstock-subscription.php:99
+#: includes/class-prevelstock-frontend.php:281 includes/class-prevelstock-subscription.php:57 includes/class-prevelstock-subscription.php:99
 msgid "Enter a valid email address."
 msgstr "Indtast en gyldig e-mailadresse."
 
-#: includes/class-prevelstock-frontend.php:281
+#: includes/class-prevelstock-frontend.php:282
 msgid "Please tick the consent box to continue."
 msgstr "Sæt kryds i samtykkefeltet for at fortsætte."
 
-#: includes/class-prevelstock-frontend.php:282
+#: includes/class-prevelstock-frontend.php:283
 msgid "Something went wrong. Please try again."
 msgstr "Noget gik galt. Prøv igen."
 
-#: includes/class-prevelstock-frontend.php:283
+#: includes/class-prevelstock-frontend.php:284
 msgid "Connection error. Please try again."
 msgstr "Forbindelsesfejl. Prøv igen."
 
-#: includes/class-prevelstock-frontend.php:284
+#: includes/class-prevelstock-frontend.php:285
 msgid "Something went wrong. Please reload the page."
 msgstr "Noget gik galt. Genindlæs siden."
 
-#: includes/class-prevelstock-frontend.php:509
+#: includes/class-prevelstock-frontend.php:526
 msgid "Close"
 msgstr "Luk"
 
-#: includes/class-prevelstock-frontend.php:601
+#: includes/class-prevelstock-frontend.php:618
 msgid "Your session has expired. Please try again."
 msgstr "Din session er udløbet. Prøv igen."
 
-#: includes/class-prevelstock-frontend.php:608
+#: includes/class-prevelstock-frontend.php:625
 msgid "The notification system is currently disabled."
 msgstr "Beskedsystemet er i øjeblikket deaktiveret."
 
-#: includes/class-prevelstock-frontend.php:634
+#: includes/class-prevelstock-frontend.php:651
 msgid "Almost done: we have sent you an email. Click the link in it to confirm your alert."
 msgstr "Næsten færdig: Vi har sendt dig en e-mail. Klik på linket i den for at bekræfte din besked."
 
-#: includes/class-prevelstock-frontend.php:636
+#: includes/class-prevelstock-frontend.php:653
 msgid "You are on the list. We will let you know as soon as it is back in stock."
 msgstr "Du er på listen. Vi giver dig besked, så snart det er tilbage på lager."
 
-#: includes/class-prevelstock-frontend.php:638
+#: includes/class-prevelstock-frontend.php:655
 msgid "You are already on the list. Your details have been updated."
 msgstr "Du er allerede på listen. Dine oplysninger er opdateret."
 
-#: includes/class-prevelstock-frontend.php:682 includes/class-prevelstock-frontend.php:799 includes/class-prevelstock-frontend.php:826
+#: includes/class-prevelstock-frontend.php:703 includes/class-prevelstock-frontend.php:841 includes/class-prevelstock-frontend.php:869
 msgid "The link is invalid or this alert has already been cancelled."
 msgstr "Linket er ugyldigt, eller denne besked er allerede annulleret."
 
-#: includes/class-prevelstock-frontend.php:683 includes/class-prevelstock-frontend.php:800
+#: includes/class-prevelstock-frontend.php:704 includes/class-prevelstock-frontend.php:842
 msgid "Alert cancelled"
 msgstr "Besked annulleret"
 
-#: includes/class-prevelstock-frontend.php:694
+#: includes/class-prevelstock-frontend.php:717
 msgid "Yes, stop notifying me"
 msgstr "Ja, stop med at give mig besked"
 
-#: includes/class-prevelstock-frontend.php:698
+#: includes/class-prevelstock-frontend.php:721
 msgid "Do you want to stop receiving notifications for this product?"
 msgstr "Vil du stoppe med at modtage beskeder om dette produkt?"
 
-#: includes/class-prevelstock-frontend.php:716
+#: includes/class-prevelstock-frontend.php:739 includes/class-prevelstock-frontend.php:822
 msgid "Stop notifications"
 msgstr "Stop beskeder"
 
-#: includes/class-prevelstock-frontend.php:754
+#: includes/class-prevelstock-frontend.php:777
 msgid "You were following this product. It is back in stock."
 msgstr "Du fulgte dette produkt. Det er tilbage på lager."
 
-#: includes/class-prevelstock-frontend.php:798
+#: includes/class-prevelstock-frontend.php:840
 msgid "Done. You will no longer receive notifications for this product."
 msgstr "Færdig. Du modtager ikke længere beskeder om dette produkt."
 
-#: includes/class-prevelstock-frontend.php:822
+#: includes/class-prevelstock-frontend.php:865
 msgid "Thank you, your alert is confirmed. We will let you know as soon as the product is back in stock."
 msgstr "Tak, din besked er bekræftet. Vi giver dig besked, så snart produktet er tilbage på lager."
 
-#: includes/class-prevelstock-frontend.php:824
+#: includes/class-prevelstock-frontend.php:867
 msgid "This alert is already confirmed."
 msgstr "Denne besked er allerede bekræftet."
 
-#: includes/class-prevelstock-frontend.php:833
+#: includes/class-prevelstock-frontend.php:876
 msgid "Back to the product"
 msgstr "Tilbage til produktet"
 
-#: includes/class-prevelstock-frontend.php:839
+#: includes/class-prevelstock-frontend.php:882
 msgid "Stock alert"
 msgstr "Lagerbesked"
 
 #. translators: %d: order number
-#: includes/class-prevelstock-orders.php:208
+#: includes/class-prevelstock-orders.php:214
 msgid "Converted: order #%d"
 msgstr "Omdannet: ordre #%d"
 
 #. translators: %d: order number
-#: includes/class-prevelstock-orders.php:226
+#: includes/class-prevelstock-orders.php:232
 msgid "Bought before being notified, alert closed: order #%d"
 msgstr "Købt, før der blev sendt besked, anmodning lukket: ordre #%d"
 
@@ -1029,6 +1073,6 @@ msgstr "Din anmodning kunne ikke gemmes, prøv igen."
 msgid "Email address confirmed."
 msgstr "E-mailadresse bekræftet."
 
-#: includes/class-prevelstock-subscription.php:563
+#: includes/class-prevelstock-subscription.php:566
 msgid "Too many requests from this connection. Please try again later."
 msgstr "For mange anmodninger fra denne forbindelse. Prøv igen senere."
